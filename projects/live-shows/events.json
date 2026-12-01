@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-24",
+  "generated": "2026-12-01",
   "events": [
     {
       "id": "vieme:695c122e3a4cf52d7f2cba15",
@@ -9014,18 +9014,6 @@
       "genre": "House, Tech House, Techno, Bass House"
     },
     {
-      "id": "vieme:6ae0433767ce0cc94d211ec6",
-      "title": "United Sound #10 Ft: Andrea Wolf, Eelz, Peach Delight",
-      "venue": "The Downbeat",
-      "city": "Victoria",
-      "date": "2026-11-22",
-      "start_time": null,
-      "ticket_url": "https://www.eventbrite.ca/e/united-sound-10-ft-andrea-wolf-eelz-peach-delight-tickets-2003754595936",
-      "price": null,
-      "image_url": "https://base44.app/api/apps/69557f7650f2cd95fbde4488/files/mp/public/69557f7650f2cd95fbde4488/145dfab52_image.webp",
-      "genre": "UK Garage, Drum & Bass, Dubstep, Jungle"
-    },
-    {
       "id": "vieme:6af52d3f929f6c8ef7c2a1f1",
       "title": "EQUINØX: A TECHNO PROJECT [NANAIMO]",
       "venue": "Level Two Nightclub, Nanaimo, BC",
@@ -9036,6 +9024,18 @@
       "price": null,
       "image_url": "https://base44.app/api/apps/69557f7650f2cd95fbde4488/files/mp/public/69557f7650f2cd95fbde4488/f1cd85233_flyer-48e86af2-1e92-425a-bcdf-588d86f1c3d4.webp",
       "genre": "Techno"
+    },
+    {
+      "id": "vieme:6ae0433767ce0cc94d211ec6",
+      "title": "United Sound #10 Ft: Andrea Wolf, Eelz, Peach Delight",
+      "venue": "The Downbeat",
+      "city": "Victoria",
+      "date": "2026-11-22",
+      "start_time": null,
+      "ticket_url": "https://www.eventbrite.ca/e/united-sound-10-ft-andrea-wolf-eelz-peach-delight-tickets-2003754595936",
+      "price": null,
+      "image_url": "https://base44.app/api/apps/69557f7650f2cd95fbde4488/files/mp/public/69557f7650f2cd95fbde4488/145dfab52_image.webp",
+      "genre": "UK Garage, Drum & Bass, Dubstep, Jungle"
     },
     {
       "id": "vieme:6af52d68cb73304c6f83a63e",
@@ -9060,138 +9060,6 @@
       "price": null,
       "image_url": "https://base44.app/api/apps/69557f7650f2cd95fbde4488/files/mp/public/69557f7650f2cd95fbde4488/b8fc8dcec_825278499_122214677756463713_6378921454263786374_n.jpg",
       "genre": "Dubstep"
-    },
-    {
-      "id": "gulfislandevents:45156",
-      "title": "Pendertecki String Quartet",
-      "venue": "Pender Island Community Hall",
-      "city": "Pender Island",
-      "date": "2026-11-24",
-      "start_time": "19:00",
-      "ticket_url": "https://gulfislandevents.com/event/pendertecki-string-quartet/",
-      "price": "$30",
-      "image_url": "https://gulfislandevents.com/wp-content/uploads/2026/10/6ad413515e51bb12000712c6.jpg",
-      "genre": null
-    },
-    {
-      "id": "coastculture:10125609",
-      "title": "Sechelt Legion: November Schedule",
-      "venue": "Sechelt Legion",
-      "city": "Sechelt",
-      "date": "2026-11-25",
-      "start_time": "15:00",
-      "ticket_url": "https://coastculture.com/event/sechelt-legion-november-schedule/2026-11-25/",
-      "price": null,
-      "image_url": "https://coastculture.com/wp-content/uploads/2026/10/Sechelt-Legion-Nov-schedule.jpg",
-      "genre": null
-    },
-    {
-      "id": "coastculture:10125692",
-      "title": "RC Legion: Open Mic And Jam",
-      "venue": "Roberts Creek Legion",
-      "city": "Roberts Creek",
-      "date": "2026-11-25",
-      "start_time": "19:00",
-      "ticket_url": "https://coastculture.com/event/rc-legion-open-mic-and-jam/2026-11-25/",
-      "price": null,
-      "image_url": "https://coastculture.com/wp-content/uploads/2024/10/RC-Open-Mic-2025.jpg",
-      "genre": null
-    },
-    {
-      "id": "performingartscomoxvalley:5017",
-      "title": "A Tribute to Earth and Sky",
-      "venue": "Regier Theatre",
-      "city": "Comox Valley",
-      "date": "2026-11-25",
-      "start_time": "19:30",
-      "ticket_url": "https://performingartscomoxvalley.ca/event/a-tribute-to-earth-and-sky-3/",
-      "price": null,
-      "image_url": "https://performingartscomoxvalley.ca/wp-content/uploads/2026/10/2026-fall-final-3.jpg",
-      "genre": null
-    },
-    {
-      "id": "humanitix:electricmermaid-livereads-charslanding-portalberni-nov25",
-      "title": "Electric Mermaid Live Reads Featuring: Mark Wonneck @Char's 6pm | Port Alberni",
-      "venue": "Char's Landing",
-      "city": "Port Alberni",
-      "date": "2026-11-25",
-      "start_time": "18:00",
-      "ticket_url": "https://events.humanitix.com/electricmermaid-livereads-charslanding-portalberni-nov25?hxchl=hex-pfl",
-      "price": null,
-      "image_url": "https://images.humanitix.com/i/f9b73cca-9764-4380-b4e2-62aaae8dbb81.jpg@original",
-      "genre": null
-    },
-    {
-      "id": "sidwilliams:pop-goes-the-sixties",
-      "title": "Pop Goes The Sixties!",
-      "venue": "Sid Williams Theatre",
-      "city": "Comox Valley",
-      "date": "2026-11-25",
-      "start_time": null,
-      "ticket_url": "https://www.sidwilliamstheatre.com/events/pop-goes-the-sixties/",
-      "price": null,
-      "image_url": "https://www.sidwilliamstheatre.com/site/assets/files/851130/aace833d-24d7-4a29-b0ab-aeb05ec419dd.800x800p50x50.jpg",
-      "genre": null
-    },
-    {
-      "id": "coastculture:10125610",
-      "title": "Sechelt Legion: November Schedule",
-      "venue": "Sechelt Legion",
-      "city": "Sechelt",
-      "date": "2026-11-26",
-      "start_time": "15:00",
-      "ticket_url": "https://coastculture.com/event/sechelt-legion-november-schedule/2026-11-26/",
-      "price": null,
-      "image_url": "https://coastculture.com/wp-content/uploads/2026/10/Sechelt-Legion-Nov-schedule.jpg",
-      "genre": null
-    },
-    {
-      "id": "coastculture:10123253",
-      "title": "Gibsons Legion: Jam Session",
-      "venue": "Gibsons Legion",
-      "city": "Gibsons",
-      "date": "2026-11-26",
-      "start_time": "19:00",
-      "ticket_url": "https://coastculture.com/event/gibsons-legion-singers-circle-jam-session-2/2026-11-26/",
-      "price": "Free",
-      "image_url": "https://coastculture.com/wp-content/uploads/2026/09/Gibsons-Jam-2026.jpg",
-      "genre": null
-    },
-    {
-      "id": "coastculture:285861",
-      "title": "Trueque: Trading Places: Un Échange • Improvised Sounds at Cardinal Hall",
-      "venue": "Eric Cardinal Hall",
-      "city": "Gibsons",
-      "date": "2026-11-26",
-      "start_time": "20:30",
-      "ticket_url": "https://coastculture.com/event/trueque-trading-places-un-echange-improvised-sounds-at-cardinal-hall/",
-      "price": "Free",
-      "image_url": "https://coastculture.com/wp-content/uploads/2026/11/Trueque-Gibsons-8.5-x-11-small-2026.jpeg",
-      "genre": null
-    },
-    {
-      "id": "gulfislandevents:47042",
-      "title": "All Saints After Dark – Blair Francis",
-      "venue": "All Saints by-the-Sea Anglican Church",
-      "city": "Salt Spring Island",
-      "date": "2026-11-26",
-      "start_time": "19:00",
-      "ticket_url": "https://gulfislandevents.com/event/all-saints-after-dark-blair-francis/",
-      "price": "$10 – $30",
-      "image_url": "https://gulfislandevents.com/wp-content/uploads/2026/11/att.PMwpTnyCAA_1mqcieirCk7Cm1vO_4ECX-9zglb7zY2E-scaled.jpeg",
-      "genre": null
-    },
-    {
-      "id": "humanitix:mayacook-charslanding-portalberni",
-      "title": "Maya Cook, intertidal jazz @Char's 7:30pm | Port Alberni",
-      "venue": "Char's Landing",
-      "city": "Port Alberni",
-      "date": "2026-11-26",
-      "start_time": "19:30",
-      "ticket_url": "https://events.humanitix.com/mayacook-charslanding-portalberni?hxchl=hex-pfl",
-      "price": null,
-      "image_url": "https://images.humanitix.com/i/d88f75dc-0c79-4bad-8ddf-8495d25cf616.jpg@original",
-      "genre": null
     },
     {
       "id": "livevictoria:903492",
@@ -9227,246 +9095,6 @@
       "ticket_url": "https://upstairs.ca/event/fridays-2/2026-11-27/",
       "price": null,
       "image_url": "https://upstairs.ca/wp-content/uploads/2023/12/UPSTAIRS-WORDPRESS-EVENT-COVER-PHOTOS-12.png",
-      "genre": null
-    },
-    {
-      "id": "coastculture:10125611",
-      "title": "Sechelt Legion: November Schedule",
-      "venue": "Sechelt Legion",
-      "city": "Sechelt",
-      "date": "2026-11-27",
-      "start_time": "15:00",
-      "ticket_url": "https://coastculture.com/event/sechelt-legion-november-schedule/2026-11-27/",
-      "price": null,
-      "image_url": "https://coastculture.com/wp-content/uploads/2026/10/Sechelt-Legion-Nov-schedule.jpg",
-      "genre": null
-    },
-    {
-      "id": "coastculture:285064",
-      "title": "GPAG: The Dee Brown Trio Encore",
-      "venue": "Gibsons Public Art Gallery",
-      "city": "Gibsons",
-      "date": "2026-11-27",
-      "start_time": "16:00",
-      "ticket_url": "https://coastculture.com/event/gpag-the-dee-brown-trio-encore/",
-      "price": "$50",
-      "image_url": "https://coastculture.com/wp-content/uploads/2026/11/DeeBrown-C2_square.jpg",
-      "genre": null
-    },
-    {
-      "id": "coastculture:10121237",
-      "title": "Madeira Park Legion: Eddy Edrik",
-      "venue": "Madeira Park Legion",
-      "city": "Madeira Park",
-      "date": "2026-11-27",
-      "start_time": "18:00",
-      "ticket_url": "https://coastculture.com/event/madeira-park-legion-eddy-edrik/2026-11-27/",
-      "price": "Free",
-      "image_url": "https://coastculture.com/wp-content/uploads/2025/05/Eddy-Edrik-2026.jpg",
-      "genre": null
-    },
-    {
-      "id": "coastculture:281897",
-      "title": "Persephone Brewing: Halfcut and the slackers",
-      "venue": "Persephone Brewing",
-      "city": "Gibsons",
-      "date": "2026-11-27",
-      "start_time": "18:00",
-      "ticket_url": "https://coastculture.com/event/persephone-brewing-halfcut-and-the-slackers/",
-      "price": null,
-      "image_url": "https://coastculture.com/wp-content/uploads/2026/09/Half-Cut-Nov-27.jpg",
-      "genre": null
-    },
-    {
-      "id": "coastculture:284998",
-      "title": "Waldorf Ballet School: Annual Winter Gala Fundraiser",
-      "venue": "Waldorf Ballet School",
-      "city": "Sechelt",
-      "date": "2026-11-27",
-      "start_time": "18:30",
-      "ticket_url": "https://coastculture.com/event/waldorf-ballet-school-annual-winter-gala-fundraiser/",
-      "price": "$25",
-      "image_url": "https://coastculture.com/wp-content/uploads/2026/11/Waldorf-Nov-27.jpg",
-      "genre": null
-    },
-    {
-      "id": "coastculture:285762",
-      "title": "Chatelech Music Theatre Ensemble Fall Revue",
-      "venue": "Chatelech Secondary School Theatre",
-      "city": "Sechelt",
-      "date": "2026-11-27",
-      "start_time": "19:00",
-      "ticket_url": "https://coastculture.com/event/chatelech-music-theatre-ensemble-fall-revue/",
-      "price": null,
-      "image_url": "https://coastculture.com/wp-content/uploads/2026/11/Fall-Review-Nov-28.jpg",
-      "genre": null
-    },
-    {
-      "id": "coastculture:286010",
-      "title": "St Bart’s: Shari Ulrich & The Unfaithful Servants",
-      "venue": "St Barts Church",
-      "city": "Gibsons",
-      "date": "2026-11-27",
-      "start_time": "19:00",
-      "ticket_url": "https://coastculture.com/event/st-barts-shari-ulrich-the-unfaithful-servants/",
-      "price": "$40",
-      "image_url": "https://coastculture.com/wp-content/uploads/2026/11/Shari-Nov-27.jpg",
-      "genre": null
-    },
-    {
-      "id": "coastculture:286483",
-      "title": "Tapworks Brewing: Wesley Rich Live",
-      "venue": "Tapworks Brewing Co.",
-      "city": "Gibsons",
-      "date": "2026-11-27",
-      "start_time": "19:00",
-      "ticket_url": "https://coastculture.com/event/tapworks-brewing-wesley-rich-live/",
-      "price": null,
-      "image_url": "https://coastculture.com/wp-content/uploads/2026/11/Westley-Rich-Nov-27.jpg",
-      "genre": null
-    },
-    {
-      "id": "coastculture:262235",
-      "title": "PR – Carlson Loft: the Steadies",
-      "venue": "Carlson Community Club",
-      "city": "Powell River",
-      "date": "2026-11-27",
-      "start_time": "20:00",
-      "ticket_url": "https://coastculture.com/event/pr-carlson-loft-the-steadies/",
-      "price": null,
-      "image_url": "https://coastculture.com/wp-content/uploads/2026/03/Steadies-Nov-27.jpg",
-      "genre": null
-    },
-    {
-      "id": "coastculture:278256",
-      "title": "RC Legion: Chase The Bear and Wounded Thief",
-      "venue": "Roberts Creek Legion",
-      "city": "Roberts Creek",
-      "date": "2026-11-27",
-      "start_time": "20:00",
-      "ticket_url": "https://coastculture.com/event/rc-legion-chase-the-bear-and-wounded-thief/",
-      "price": "$15 – $20",
-      "image_url": "https://coastculture.com/wp-content/uploads/2026/08/Chase-Nov-27.jpg",
-      "genre": null
-    },
-    {
-      "id": "gulfislandevents:46404",
-      "title": "Victoria Baroque – Festive Concertos",
-      "venue": "Salt Spring Island United Church (Ganges)",
-      "city": "Salt Spring Island",
-      "date": "2026-11-27",
-      "start_time": "14:00",
-      "ticket_url": "https://gulfislandevents.com/event/victoria-baroque-festive-concertos/",
-      "price": "$30.00",
-      "image_url": "https://gulfislandevents.com/wp-content/uploads/2026/11/Festive-Concertos-21-x-21-in-scaled.jpg",
-      "genre": null
-    },
-    {
-      "id": "gulfislandevents:10005636",
-      "title": "Just Dance!",
-      "venue": "North Galiano Community Hall",
-      "city": "Galiano Island",
-      "date": "2026-11-27",
-      "start_time": "15:30",
-      "ticket_url": "https://gulfislandevents.com/event/just-dance-3/2026-11-27/",
-      "price": "Free",
-      "image_url": "https://gulfislandevents.com/wp-content/uploads/2026/10/848713364_10235143021693190_2779142225767040434_n.jpg",
-      "genre": null
-    },
-    {
-      "id": "gulfislandevents:10005760",
-      "title": "Live Music At the Inn",
-      "venue": "Galiano Oceanfront Inn and Spa",
-      "city": "Galiano Island",
-      "date": "2026-11-27",
-      "start_time": "16:00",
-      "ticket_url": "https://gulfislandevents.com/event/live-music-at-the-inn-7/2026-11-27/",
-      "price": "Free",
-      "image_url": "https://gulfislandevents.com/wp-content/uploads/2026/11/886633814_10242011582697913_2167741280267721115_n.jpg",
-      "genre": null
-    },
-    {
-      "id": "gulfislandevents:46190",
-      "title": "INTERWEAVE ENSEMBLE: LIVE",
-      "venue": "ArtSpring",
-      "city": "",
-      "date": "2026-11-27",
-      "start_time": "19:30",
-      "ticket_url": "https://gulfislandevents.com/event/interweave-ensemble-live/",
-      "price": "$15 – $30",
-      "image_url": "https://gulfislandevents.com/wp-content/uploads/2026/11/NOV27-SQUARE.png",
-      "genre": null
-    },
-    {
-      "id": "performingartscomoxvalley:4882",
-      "title": "Just in Time Choirs Fall 2026 Concerts – Made in Canada",
-      "venue": "Sid Williams Theatre",
-      "city": "Comox Valley",
-      "date": "2026-11-27",
-      "start_time": "19:00",
-      "ticket_url": "https://performingartscomoxvalley.ca/event/just-in-time-choirs-fall-2026-concerts-made-in-canada/",
-      "price": null,
-      "image_url": "https://performingartscomoxvalley.ca/wp-content/uploads/2026/09/Made-in-Canada-pic-600.jpg",
-      "genre": null
-    },
-    {
-      "id": "campbellrivernow:11787",
-      "title": "Pajama Skate at Strathcona Gardens",
-      "venue": "Strathcona Gardens",
-      "city": "Campbell River",
-      "date": "2026-11-27",
-      "start_time": "17:15",
-      "ticket_url": "https://campbellrivernow.com/event/pajama-skate/",
-      "price": "$3.50 – $6.75",
-      "image_url": "https://campbellrivernow.com/wp-content/uploads/2025/11/pajama-skate-new.webp",
-      "genre": null
-    },
-    {
-      "id": "campbellrivernow:19673",
-      "title": "Garret T. Willie",
-      "venue": "Tidemark Theatre",
-      "city": "Campbell River",
-      "date": "2026-11-27",
-      "start_time": "19:30",
-      "ticket_url": "https://campbellrivernow.com/event/garret-t-willie/",
-      "price": "$45",
-      "image_url": "https://campbellrivernow.com/wp-content/uploads/2026/09/Garret-T-Willie.webp",
-      "genre": null
-    },
-    {
-      "id": "qathet365:15023",
-      "title": "The Steadies in Concert",
-      "venue": "Carlson Loft",
-      "city": "Powell River",
-      "date": "2026-11-27",
-      "start_time": "20:00",
-      "ticket_url": "https://qathet365.ca/event/__trashed-238__trashed/",
-      "price": null,
-      "image_url": null,
-      "genre": null
-    },
-    {
-      "id": "showpass:1563432",
-      "title": "Forward Victoria Film Premiere & Afterparty ft. Sweet Thursday",
-      "venue": "Vic Theatre",
-      "city": "Victoria",
-      "date": "2026-11-27",
-      "start_time": "19:45",
-      "ticket_url": "https://www.showpass.com/forward-victoria-film-premiere/",
-      "price": "$15–$24 CAD",
-      "image_url": "https://doavub8d2uzrx.cloudfront.net/media/images/events/personal-8/images/a479abb6-3c8.png",
-      "genre": null
-    },
-    {
-      "id": "showpass:1582060",
-      "title": "THE STEADIES IN POWELL RIVER BC AT CARLSON LOFT *LIVE ALBUM RELEASE!",
-      "venue": "Carlson Loft",
-      "city": "Powell River",
-      "date": "2026-11-27",
-      "start_time": "20:00",
-      "ticket_url": "https://www.showpass.com/the-steadies-in-powell-river-bc-at-carlson-loft-live-album-release/",
-      "price": "$30 CAD",
-      "image_url": "https://doavub8d2uzrx.cloudfront.net/media/images/events/the-steadies/images/c297ed28-1fd.png",
       "genre": null
     },
     {
@@ -9506,174 +9134,6 @@
       "genre": null
     },
     {
-      "id": "coastculture:10125175",
-      "title": "Rise and Shine: Dance in the Dome",
-      "venue": null,
-      "city": "",
-      "date": "2026-11-28",
-      "start_time": "10:00",
-      "ticket_url": "https://coastculture.com/event/rise-and-shine-dance-in-the-dome/2026-11-28/",
-      "price": "$20 – $25",
-      "image_url": "https://coastculture.com/wp-content/uploads/2026/10/rise-and-shine-dance-1.jpg",
-      "genre": null
-    },
-    {
-      "id": "coastculture:10124904",
-      "title": "Pender Harbour Performance Centre: Super Seniors",
-      "venue": "Pender Harbour School of Music",
-      "city": "Madeira Park",
-      "date": "2026-11-28",
-      "start_time": "14:00",
-      "ticket_url": "https://coastculture.com/event/pender-harbour-performance-centre-super-seniors/2026-11-28/",
-      "price": "$25",
-      "image_url": "https://coastculture.com/wp-content/uploads/2026/10/SuperSeniors-2048x602-2.jpeg",
-      "genre": null
-    },
-    {
-      "id": "coastculture:278183",
-      "title": "Persephone Brewing: Aranas",
-      "venue": "Persephone Brewing",
-      "city": "Gibsons",
-      "date": "2026-11-28",
-      "start_time": "15:00",
-      "ticket_url": "https://coastculture.com/event/persephone-brewing-aranas/",
-      "price": null,
-      "image_url": "https://coastculture.com/wp-content/uploads/2026/08/Aranas-no-date-2.jpg",
-      "genre": null
-    },
-    {
-      "id": "coastculture:10125547",
-      "title": "Calvary Baptist Church: Inspirito Vocal Ensemble “In Rhythm”",
-      "venue": "Calvary Baptist Church",
-      "city": "Gibsons",
-      "date": "2026-11-28",
-      "start_time": "15:00",
-      "ticket_url": "https://coastculture.com/event/calvary-baptist-church-inspirito-vocal-ensemble-in-rhythm/2026-11-28/",
-      "price": "$25",
-      "image_url": "https://coastculture.com/wp-content/uploads/2026/10/Inspirito-Nov-29.jpg",
-      "genre": null
-    },
-    {
-      "id": "coastculture:10126482",
-      "title": "PR – Hot Off The Press",
-      "venue": "Old Man Pho",
-      "city": "Powell River",
-      "date": "2026-11-28",
-      "start_time": "16:00",
-      "ticket_url": "https://coastculture.com/event/pr-hot-off-the-press/2026-11-28/",
-      "price": null,
-      "image_url": "https://coastculture.com/wp-content/uploads/2026/11/Hot-Off-Nov-29.jpg",
-      "genre": null
-    },
-    {
-      "id": "coastculture:283966",
-      "title": "Backeddy Pub: Joe Stanton",
-      "venue": "Backeddy Resort &amp; Marina",
-      "city": "Egmont",
-      "date": "2026-11-28",
-      "start_time": "17:00",
-      "ticket_url": "https://coastculture.com/event/backeddy-pub-joe-stanton/",
-      "price": null,
-      "image_url": "https://coastculture.com/wp-content/uploads/2025/10/joe-stanton-backeddy.jpg",
-      "genre": null
-    },
-    {
-      "id": "coastculture:10126897",
-      "title": "One Foot Crow Distillery: Wesley Rich",
-      "venue": "One Foot Crow Craft Distillery",
-      "city": "Gibsons",
-      "date": "2026-11-28",
-      "start_time": "17:00",
-      "ticket_url": "https://coastculture.com/event/one-foot-crow-distillery-wesley-rich/2026-11-28/",
-      "price": null,
-      "image_url": "https://coastculture.com/wp-content/uploads/2026/11/Wesley-Rich-the-Crow-Sats-2026.jpg",
-      "genre": null
-    },
-    {
-      "id": "coastculture:283657",
-      "title": "Mad Park Art: Movember Mustache Party",
-      "venue": "Mad Park Art",
-      "city": "Madeira Park",
-      "date": "2026-11-28",
-      "start_time": "19:00",
-      "ticket_url": "https://coastculture.com/event/mad-park-art-movember-mustache-party/",
-      "price": null,
-      "image_url": "https://coastculture.com/wp-content/uploads/2026/10/Mad-Park-Nov-14.jpg",
-      "genre": null
-    },
-    {
-      "id": "coastculture:282302",
-      "title": "RC Legion: The Steadies",
-      "venue": "Roberts Creek Legion",
-      "city": "Roberts Creek",
-      "date": "2026-11-28",
-      "start_time": "20:00",
-      "ticket_url": "https://coastculture.com/event/rc-legion-the-steadies/",
-      "price": "$15 – $25",
-      "image_url": "https://coastculture.com/wp-content/uploads/2026/09/Steadies-Nov-28.jpg",
-      "genre": null
-    },
-    {
-      "id": "coastculture:286017",
-      "title": "Sechelt Legion: trenchraid",
-      "venue": "Sechelt Legion",
-      "city": "Sechelt",
-      "date": "2026-11-28",
-      "start_time": "20:00",
-      "ticket_url": "https://coastculture.com/event/sechelt-legion-trenchraid/",
-      "price": "$20",
-      "image_url": "https://coastculture.com/wp-content/uploads/2026/11/Trenchraid-Nov-28.jpg",
-      "genre": null
-    },
-    {
-      "id": "coastculture:270222",
-      "title": "PR – Cranberry Pub: The Twisted Toneados",
-      "venue": "Cranberry Pub",
-      "city": "Powell River",
-      "date": "2026-11-28",
-      "start_time": "21:00",
-      "ticket_url": "https://coastculture.com/event/pr-cranberry-pub-the-twisted-toneados/",
-      "price": "$10",
-      "image_url": "https://coastculture.com/wp-content/uploads/2026/06/twisted-tornados-nov-21.jpg",
-      "genre": null
-    },
-    {
-      "id": "coastculture:279455",
-      "title": "101 Brewhouse: EDM Night w/DJ Allan Harding",
-      "venue": "The 101 Brewhouse + Distillery",
-      "city": "Gibsons",
-      "date": "2026-11-28",
-      "start_time": "21:00",
-      "ticket_url": "https://coastculture.com/event/101-brewhouse-edm-night-w-dj-allan-harding/",
-      "price": "Free",
-      "image_url": "https://coastculture.com/wp-content/uploads/2026/09/EDM-Nov-28.jpg",
-      "genre": null
-    },
-    {
-      "id": "gulfislandevents:47352",
-      "title": "Islanders Hot Club",
-      "venue": "The Arbutus Grill",
-      "city": "Mayne Island",
-      "date": "2026-11-28",
-      "start_time": "17:00",
-      "ticket_url": "https://gulfislandevents.com/event/islanders-hot-club/",
-      "price": "Free",
-      "image_url": "https://gulfislandevents.com/wp-content/uploads/2026/11/865725947_1128354983134205_233611425573385492_n.jpg",
-      "genre": null
-    },
-    {
-      "id": "gulfislandevents:44265",
-      "title": "Name that Tune",
-      "venue": "Saturna Community Hall",
-      "city": "Saturna,",
-      "date": "2026-11-28",
-      "start_time": "19:00",
-      "ticket_url": "https://gulfislandevents.com/event/name-that-tune/",
-      "price": null,
-      "image_url": "https://gulfislandevents.com/wp-content/uploads/2026/10/839559415_10162910920496786_8830178050612074171_n.jpg",
-      "genre": null
-    },
-    {
       "id": "vieme:6ae048036315696bcef2a060",
       "title": "Neon Arcade Rave II",
       "venue": "Glitch Bar & Arcade Room",
@@ -9710,148 +9170,16 @@
       "genre": "Hard Techno, Trance"
     },
     {
-      "id": "showpass:1550465",
-      "title": "TRIBUTES TO CCR LIVE! @ GRAMMA’S PUB GIBSONS!",
-      "venue": "Gramma’s Pub",
-      "city": "Gibsons",
+      "id": "vieme:6b06056aed13f65a539260b2",
+      "title": "Glow Party @LUX Nightclub",
+      "venue": "LUX Nightclub, 240 Skinner ST",
+      "city": "Nanaimo",
       "date": "2026-11-28",
-      "start_time": "18:30",
-      "ticket_url": "https://www.showpass.com/ccrgibsons/",
-      "price": "$25–$40 CAD",
-      "image_url": "https://doavub8d2uzrx.cloudfront.net/media/images/events/good-time-bookings/images/8a92eead-46e.png",
-      "genre": null
-    },
-    {
-      "id": "showpass:1550274",
-      "title": "TRAGICALLY HIP TRIBUTE LIVE! @ GRAMMA’S PUB GIBSONS!",
-      "venue": "Gramma’s Pub",
-      "city": "Gibsons",
-      "date": "2026-11-28",
-      "start_time": "20:30",
-      "ticket_url": "https://www.showpass.com/hipgrammaspub/",
-      "price": "$25–$40 CAD",
-      "image_url": "https://doavub8d2uzrx.cloudfront.net/media/images/events/good-time-bookings/images/28a3e7dd-756.png",
-      "genre": null
-    },
-    {
-      "id": "coastculture:10126483",
-      "title": "PR – Hot Off The Press",
-      "venue": "Old Man Pho",
-      "city": "Powell River",
-      "date": "2026-11-29",
-      "start_time": "10:00",
-      "ticket_url": "https://coastculture.com/event/pr-hot-off-the-press/2026-11-29/",
+      "start_time": null,
+      "ticket_url": null,
       "price": null,
-      "image_url": "https://coastculture.com/wp-content/uploads/2026/11/Hot-Off-Nov-29.jpg",
-      "genre": null
-    },
-    {
-      "id": "coastculture:286401",
-      "title": "Brazilian Samba Class",
-      "venue": "xwilkway / Halfmoon Bay Community Hall",
-      "city": "Halfmoon Bay",
-      "date": "2026-11-29",
-      "start_time": "11:00",
-      "ticket_url": "https://coastculture.com/event/brazilian-samba-class/",
-      "price": null,
-      "image_url": "https://coastculture.com/wp-content/uploads/2026/11/samba-nov-29.jpg",
-      "genre": null
-    },
-    {
-      "id": "coastculture:274625",
-      "title": "Madeira Park Legion: Matchbox Bluze",
-      "venue": "Madeira Park Legion",
-      "city": "Madeira Park",
-      "date": "2026-11-29",
-      "start_time": "14:00",
-      "ticket_url": "https://coastculture.com/event/madeira-park-legion-matchbox-bluze/",
-      "price": "$10",
-      "image_url": null,
-      "genre": null
-    },
-    {
-      "id": "coastculture:10124905",
-      "title": "Pender Harbour Performance Centre: Super Seniors",
-      "venue": "Pender Harbour School of Music",
-      "city": "Madeira Park",
-      "date": "2026-11-29",
-      "start_time": "14:00",
-      "ticket_url": "https://coastculture.com/event/pender-harbour-performance-centre-super-seniors/2026-11-29/",
-      "price": "$25",
-      "image_url": "https://coastculture.com/wp-content/uploads/2026/10/SuperSeniors-2048x602-2.jpeg",
-      "genre": null
-    },
-    {
-      "id": "coastculture:285091",
-      "title": "PR – Evergreen Theatre: Music of the Romantic Era with qathet Symphony Orchestra",
-      "venue": "Evergreen Theatre",
-      "city": "Powell River",
-      "date": "2026-11-29",
-      "start_time": "14:00",
-      "ticket_url": "https://coastculture.com/event/pr-evergreen-theatre-music-of-the-romantic-era-with-qathet-symphony-orchestra/",
-      "price": null,
-      "image_url": "https://coastculture.com/wp-content/uploads/2026/11/symphony-Nov-29.jpg",
-      "genre": null
-    },
-    {
-      "id": "coastculture:10125298",
-      "title": "PR – Powell River Legion: Sunday Jam",
-      "venue": "Powell River Legion",
-      "city": "Powell River",
-      "date": "2026-11-29",
-      "start_time": "15:00",
-      "ticket_url": "https://coastculture.com/event/pr-powell-river-legion-sunday-jam-2/2026-11-29/",
-      "price": "Free",
-      "image_url": "https://coastculture.com/wp-content/uploads/2025/02/PR-Legion-Jam-ongling.jpg",
-      "genre": null
-    },
-    {
-      "id": "coastculture:280480",
-      "title": "Persephone Brewing: Sean Peters",
-      "venue": "Persephone Brewing",
-      "city": "Gibsons",
-      "date": "2026-11-29",
-      "start_time": "15:00",
-      "ticket_url": "https://coastculture.com/event/persephone-brewing-sean-peters/",
-      "price": null,
-      "image_url": "https://coastculture.com/wp-content/uploads/2026/09/Sean-Peters-Persephone-no-date.jpg",
-      "genre": null
-    },
-    {
-      "id": "coastculture:10125548",
-      "title": "Calvary Baptist Church: Inspirito Vocal Ensemble “In Rhythm”",
-      "venue": "Calvary Baptist Church",
-      "city": "Gibsons",
-      "date": "2026-11-29",
-      "start_time": "15:00",
-      "ticket_url": "https://coastculture.com/event/calvary-baptist-church-inspirito-vocal-ensemble-in-rhythm/2026-11-29/",
-      "price": "$25",
-      "image_url": "https://coastculture.com/wp-content/uploads/2026/10/Inspirito-Nov-29.jpg",
-      "genre": null
-    },
-    {
-      "id": "coastculture:10126239",
-      "title": "Brickers Cidery: Sunday Live Music & Events",
-      "venue": "Brickers Cider Company",
-      "city": "Sechelt",
-      "date": "2026-11-29",
-      "start_time": "15:00",
-      "ticket_url": "https://coastculture.com/event/brickers-cidery-sunday-live-music-events/2026-11-29/",
-      "price": null,
-      "image_url": "https://coastculture.com/wp-content/uploads/2026/07/Brickers-Sunday-no-date-3-5.jpg",
-      "genre": null
-    },
-    {
-      "id": "qathet365:15028",
-      "title": "Music of the Romantic Era with qathet Symphony Orchestra",
-      "venue": "Evergreen Theatre",
-      "city": "Powell River",
-      "date": "2026-11-29",
-      "start_time": "14:00",
-      "ticket_url": "https://qathet365.ca/event/qso-romantic-era-concert/",
-      "price": null,
-      "image_url": null,
-      "genre": null
+      "image_url": "https://base44.app/api/apps/69557f7650f2cd95fbde4488/files/mp/public/69557f7650f2cd95fbde4488/5d1c340dab4ed9c3485dcfbbc1d76913_13455.png",
+      "genre": "House, Bass House"
     },
     {
       "id": "vieme:6ae27139b99c037425adf4ee",
@@ -9866,6 +9194,18 @@
       "genre": "House, Techno, Drum & Bass, Breakbeat, Tech House, UK Garage"
     },
     {
+      "id": "vieme:6b060678239ea46c42711f05",
+      "title": "Canis Loopus & Mattix @ LUX Nightclub",
+      "venue": "LUX Nightclub, 240 Skinner St",
+      "city": "Nanaimo",
+      "date": "2026-11-29",
+      "start_time": null,
+      "ticket_url": null,
+      "price": null,
+      "image_url": "https://base44.app/api/apps/69557f7650f2cd95fbde4488/files/mp/public/69557f7650f2cd95fbde4488/892b56b08780ce08137e702178fd2675_13777.jpg",
+      "genre": "House, Techno, Bass House"
+    },
+    {
       "id": "vieme:6af52d68cb73304c6f83a63f",
       "title": "RUSH Sat Nov 28: JFrank All Night Long",
       "venue": "1605 Store Street",
@@ -9878,27 +9218,27 @@
       "genre": "House"
     },
     {
-      "id": "qathet365:10009970",
-      "title": "Classical Monday Matinées",
-      "venue": "The Arts Hub at tiskʷat",
-      "city": "Powell River",
-      "date": "2026-11-30",
-      "start_time": "13:00",
-      "ticket_url": "https://qathet365.ca/event/classical-monday-matinees/2026-11-30/",
+      "id": "coastculture:10127423",
+      "title": "Sechelt Legion: December Schedule",
+      "venue": "Sechelt Legion",
+      "city": "Sechelt",
+      "date": "2026-12-02",
+      "start_time": "15:00",
+      "ticket_url": "https://coastculture.com/event/sechelt-legion-december-schedule/2026-12-02/",
       "price": null,
-      "image_url": "https://qathet365.ca/wp-content/uploads/2026/10/Classical-Monday-Matinees.png",
+      "image_url": "https://coastculture.com/wp-content/uploads/2026/11/Sechelt-Legion-Dec-Schedule-2026.jpg",
       "genre": null
     },
     {
-      "id": "sidwilliams:glob",
-      "title": "Glob",
-      "venue": "Sid Williams Theatre",
-      "city": "Comox Valley",
-      "date": "2026-11-30",
-      "start_time": null,
-      "ticket_url": "https://www.sidwilliamstheatre.com/events/glob/",
-      "price": null,
-      "image_url": "https://www.sidwilliamstheatre.com/site/assets/files/850846/e32cd02d-7e88-4e49-8acd-b002b5b25d84.800x800p50x50.jpg",
+      "id": "coastculture:286810",
+      "title": "Chatelech School Theatre: Fiddlers Wild Winter Showcase",
+      "venue": "Chatelech Secondary School",
+      "city": "Sechelt",
+      "date": "2026-12-02",
+      "start_time": "17:30",
+      "ticket_url": "https://coastculture.com/event/chatelech-school-theatre-fiddlers-wild-winter-showcase/",
+      "price": "$22.73",
+      "image_url": "https://coastculture.com/wp-content/uploads/2026/11/Fiddlers-Wild-no-date.jpg",
       "genre": null
     },
     {
@@ -9911,6 +9251,18 @@
       "ticket_url": "https://coastculture.com/event/ph-school-of-music-holiday-high-tea/",
       "price": "$40",
       "image_url": "https://coastculture.com/wp-content/uploads/2026/11/High-Tea-Dec-3.jpg",
+      "genre": null
+    },
+    {
+      "id": "coastculture:10127424",
+      "title": "Sechelt Legion: December Schedule",
+      "venue": "Sechelt Legion",
+      "city": "Sechelt",
+      "date": "2026-12-03",
+      "start_time": "15:00",
+      "ticket_url": "https://coastculture.com/event/sechelt-legion-december-schedule/2026-12-03/",
+      "price": null,
+      "image_url": "https://coastculture.com/wp-content/uploads/2026/11/Sechelt-Legion-Dec-Schedule-2026.jpg",
       "genre": null
     },
     {
@@ -9935,6 +9287,30 @@
       "ticket_url": "https://coastculture.com/event/tapworks-coastal-hosts-open-mic/",
       "price": null,
       "image_url": "https://coastculture.com/wp-content/uploads/2025/01/Open-Mic-tapworks-2026.jpg",
+      "genre": null
+    },
+    {
+      "id": "coastculture:282296",
+      "title": "RC Legion: Rainbow Bridge",
+      "venue": "Roberts Creek Legion",
+      "city": "Roberts Creek",
+      "date": "2026-12-03",
+      "start_time": "20:00",
+      "ticket_url": "https://coastculture.com/event/rc-legion-rainbow-bridge/",
+      "price": "$10 – $15",
+      "image_url": "https://coastculture.com/wp-content/uploads/2026/09/Rainbow-Bridge-Dec-3.jpg",
+      "genre": null
+    },
+    {
+      "id": "gulfislandevents:47802",
+      "title": "After Dark – Sky Lintott",
+      "venue": "All Saints by-the-Sea Anglican Church",
+      "city": "Salt Spring Island",
+      "date": "2026-12-03",
+      "start_time": "19:00",
+      "ticket_url": "https://gulfislandevents.com/event/after-dark-sky-lintott/",
+      "price": "$10 – $30",
+      "image_url": "https://gulfislandevents.com/wp-content/uploads/2026/11/att.udrMbM9DAHn3zgiMHqm-elVyaQk77RgUH8Ibw6W488w.jpeg",
       "genre": null
     },
     {
@@ -9971,6 +9347,18 @@
       "ticket_url": "https://upstairs.ca/event/fridays-2/2026-12-04/",
       "price": null,
       "image_url": "https://upstairs.ca/wp-content/uploads/2023/12/UPSTAIRS-WORDPRESS-EVENT-COVER-PHOTOS-12.png",
+      "genre": null
+    },
+    {
+      "id": "coastculture:10127425",
+      "title": "Sechelt Legion: December Schedule",
+      "venue": "Sechelt Legion",
+      "city": "Sechelt",
+      "date": "2026-12-04",
+      "start_time": "15:00",
+      "ticket_url": "https://coastculture.com/event/sechelt-legion-december-schedule/2026-12-04/",
+      "price": null,
+      "image_url": "https://coastculture.com/wp-content/uploads/2026/11/Sechelt-Legion-Dec-Schedule-2026.jpg",
       "genre": null
     },
     {
@@ -10035,7 +9423,7 @@
     },
     {
       "id": "coastculture:286284",
-      "title": "PR – Cranberry Hall: Sout Mountain",
+      "title": "PR – Cranberry Hall: Scout Mountain",
       "venue": "Cranberry Hall",
       "city": "",
       "date": "2026-12-04",
@@ -10067,6 +9455,18 @@
       "ticket_url": "https://coastculture.com/event/gumboot-cafe-selina-martin-winter-canada-tour/",
       "price": "$20 – $30",
       "image_url": "https://coastculture.com/wp-content/uploads/2026/11/Selena-Dec-4.jpg",
+      "genre": null
+    },
+    {
+      "id": "coastculture:285566",
+      "title": "RC Legion: Sweet Jammy Funk with dj Robby Luv Dub",
+      "venue": "Roberts Creek Legion",
+      "city": "Roberts Creek",
+      "date": "2026-12-04",
+      "start_time": "22:00",
+      "ticket_url": "https://coastculture.com/event/rc-legion-sweet-jammy-funk-with-dj-robby-luv-dub/",
+      "price": "$5 – $10",
+      "image_url": "https://coastculture.com/wp-content/uploads/2026/11/Funk-Dec-3.jpg",
       "genre": null
     },
     {
@@ -10116,6 +9516,18 @@
       "price": null,
       "image_url": null,
       "genre": null
+    },
+    {
+      "id": "vieme:6b0607750e30c8fbe0ccc82f",
+      "title": "Rave'n into the Weekend Vol.1",
+      "venue": "LUX Nightclub, 240 Skinner St",
+      "city": "Nanaimo",
+      "date": "2026-12-04",
+      "start_time": null,
+      "ticket_url": null,
+      "price": null,
+      "image_url": "https://base44.app/api/apps/69557f7650f2cd95fbde4488/files/mp/public/69557f7650f2cd95fbde4488/f1b6c1641505c2f4d40636d2b61f39ce_13732.png",
+      "genre": "House, Techno, Trance, Drum & Bass, Dubstep, Breakbeat, Ambient, Progressive, Downtempo, UK Garage, Tech House, Hardstyle, Psy Trance, Indie Dance, Liquid, Disco, Bass House, Jungle, UKG, Soul"
     },
     {
       "id": "livevictoria:907581",
@@ -10190,6 +9602,30 @@
       "genre": null
     },
     {
+      "id": "coastculture:286762",
+      "title": "PR – Carlson Club Christmas Bash & Toy Drive",
+      "venue": "Carlson Community Club",
+      "city": "Powell River",
+      "date": "2026-12-05",
+      "start_time": "16:30",
+      "ticket_url": "https://coastculture.com/event/pr-carlson-club-christmas-bash-toy-drive/",
+      "price": "$10",
+      "image_url": "https://coastculture.com/wp-content/uploads/2026/11/Christmas-Bash-Dec-5.jpg",
+      "genre": null
+    },
+    {
+      "id": "coastculture:283966",
+      "title": "Backeddy Pub: Joe Stanton",
+      "venue": "Backeddy Resort &amp; Marina",
+      "city": "Egmont",
+      "date": "2026-12-05",
+      "start_time": "17:00",
+      "ticket_url": "https://coastculture.com/event/backeddy-pub-joe-stanton/",
+      "price": null,
+      "image_url": "https://coastculture.com/wp-content/uploads/2025/10/joe-stanton-backeddy.jpg",
+      "genre": null
+    },
+    {
       "id": "coastculture:10126898",
       "title": "One Foot Crow Distillery: Wesley Rich",
       "venue": "One Foot Crow Craft Distillery",
@@ -10223,6 +9659,18 @@
       "ticket_url": "https://coastculture.com/event/when-the-stars-shone-down-choral-concert-with-a-cappella-strait-and-choralations-youth-ensemble/2026-12-05/",
       "price": "$20",
       "image_url": "https://coastculture.com/wp-content/uploads/2026/11/WhenStarsShone-EMAIL-2026-Dec4-5-2.jpg",
+      "genre": null
+    },
+    {
+      "id": "coastculture:284514",
+      "title": "RC Legion: La Chinga, Subteraliens, Janky Tyger",
+      "venue": "Roberts Creek Legion",
+      "city": "Roberts Creek",
+      "date": "2026-12-05",
+      "start_time": "20:00",
+      "ticket_url": "https://coastculture.com/event/rc-legion-la-chinga-subteraliens-janky-tyger/",
+      "price": "$10 – $20",
+      "image_url": "https://coastculture.com/wp-content/uploads/2026/10/La-Chinga-Dec-5.jpg",
       "genre": null
     },
     {
@@ -10286,6 +9734,30 @@
       "genre": "House, Bass, Indie Dance"
     },
     {
+      "id": "vieme:6b06086e33f0fba8c18872a3",
+      "title": "Ill Lyrics | Hip-Hop & House",
+      "venue": "LUX Nightclub, 240 Skinner St",
+      "city": "Nanaimo",
+      "date": "2026-12-05",
+      "start_time": null,
+      "ticket_url": null,
+      "price": null,
+      "image_url": "https://base44.app/api/apps/69557f7650f2cd95fbde4488/files/mp/public/69557f7650f2cd95fbde4488/d54aa11822c599c02a16191c04e93962_13215.png",
+      "genre": "House, Breakbeat"
+    },
+    {
+      "id": "vieme:6af52d68cb73304c6f83a640",
+      "title": "Apres Ski Rave",
+      "venue": "1415 Broad St",
+      "city": "Victoria",
+      "date": "2026-12-05",
+      "start_time": null,
+      "ticket_url": "https://admitone.com/events/victoria/community/club-night/apres-ski-rave/0SPERA",
+      "price": null,
+      "image_url": "https://yprlpjnmkaptxwvtfidx.supabase.co/storage/v1/object/public/event-main-images/acdc0711-b0dd-4b21-a376-032ff6a770c0/main_image.jpeg",
+      "genre": "House, UK Garage, Techno"
+    },
+    {
       "id": "showpass:1576790",
       "title": "Victoria Children’s Choir Presents: Signature Winter Concert",
       "venue": "Alix Goolden Performance Hall",
@@ -10334,6 +9806,18 @@
       "genre": null
     },
     {
+      "id": "coastculture:282607",
+      "title": "Madeira Park Legion: Half Cut & the Slackers",
+      "venue": "Madeira Park Legion",
+      "city": "Madeira Park",
+      "date": "2026-12-06",
+      "start_time": "14:00",
+      "ticket_url": "https://coastculture.com/event/madeira-park-legion-half-cut-the-slackers/",
+      "price": "$10",
+      "image_url": "https://coastculture.com/wp-content/uploads/2026/10/Half-Cut-Dec-6.jpg",
+      "genre": null
+    },
+    {
       "id": "coastculture:285571",
       "title": "PHMS Presents Cool Yule, Festive Cheer with Gypsy Jazz",
       "venue": "Pender Harbour Performance Centre",
@@ -10343,18 +9827,6 @@
       "ticket_url": "https://coastculture.com/event/phms-presents-cool-yule-festive-cheer-with-gypsy-jazz/",
       "price": "$30",
       "image_url": "https://coastculture.com/wp-content/uploads/2026/11/PHMS-Cool-Yule-Gypsy-Jazz-Holiday-concert-12-6-2026.jpg",
-      "genre": null
-    },
-    {
-      "id": "coastculture:285814",
-      "title": "PH Performance Centre: Cool Yule",
-      "venue": "Pender Harbour Performance Centre",
-      "city": "Madeira Park",
-      "date": "2026-12-06",
-      "start_time": "14:00",
-      "ticket_url": "https://coastculture.com/event/ph-performance-centre-cool-yule/",
-      "price": "$30",
-      "image_url": "https://coastculture.com/wp-content/uploads/2026/11/cool-yule-Dec-6.jpg",
       "genre": null
     },
     {
@@ -10379,6 +9851,18 @@
       "ticket_url": "https://coastculture.com/event/brickers-cidery-sunday-live-music-events/2026-12-06/",
       "price": null,
       "image_url": "https://coastculture.com/wp-content/uploads/2026/07/Brickers-Sunday-no-date-3-5.jpg",
+      "genre": null
+    },
+    {
+      "id": "coastculture:285166",
+      "title": "PR – The Alley: Dead Bob Nothing Changes Everything Tour",
+      "venue": "The Alley",
+      "city": "Powell River",
+      "date": "2026-12-06",
+      "start_time": "19:00",
+      "ticket_url": "https://coastculture.com/event/pr-the-alley-dead-bob-nothing-changes-everything-tour/",
+      "price": "$10 – $35",
+      "image_url": "https://coastculture.com/wp-content/uploads/2026/11/Dead-Bob-Dec-6.jpg",
       "genre": null
     },
     {
@@ -10413,6 +9897,18 @@
       "date": "2026-12-06",
       "start_time": "11:00",
       "ticket_url": "https://qathet365.ca/event/vinylflip-fall-2026/",
+      "price": null,
+      "image_url": null,
+      "genre": null
+    },
+    {
+      "id": "qathet365:10011513",
+      "title": "qathet dance collective",
+      "venue": "Elements Movement",
+      "city": "Powell River",
+      "date": "2026-12-06",
+      "start_time": "18:30",
+      "ticket_url": "https://qathet365.ca/event/qathet-dance-collective/2026-12-06/",
       "price": null,
       "image_url": null,
       "genre": null
@@ -10454,6 +9950,30 @@
       "genre": "Bass House, House, Tech House"
     },
     {
+      "id": "vieme:6b0e34bada0d4c0c912cd1c6",
+      "title": "Thirrrsty Barrr's Yo Ho Ho: 2026",
+      "venue": "Swan's",
+      "city": "Victoria",
+      "date": "2026-12-06",
+      "start_time": null,
+      "ticket_url": "https://www.eventbrite.com/e/thirrrsty-barrrs-yo-ho-ho-2026-tickets-2004274629370",
+      "price": null,
+      "image_url": "https://base44.app/api/apps/69557f7650f2cd95fbde4488/files/mp/public/69557f7650f2cd95fbde4488/0c22e682642777b54407379d6330900d_https3A2F2Fcdn.webp",
+      "genre": "House, Bass House"
+    },
+    {
+      "id": "vieme:6b060913a6a9f95ab1b1f0d1",
+      "title": "Ladies Night @ LUX Nightclub",
+      "venue": "LUX Nightclub, 240 Skinner St",
+      "city": "Nanaimo",
+      "date": "2026-12-06",
+      "start_time": null,
+      "ticket_url": null,
+      "price": null,
+      "image_url": "https://base44.app/api/apps/69557f7650f2cd95fbde4488/files/mp/public/69557f7650f2cd95fbde4488/b7bf11f256b6e53aefb5ab1faadbe933_13741.png",
+      "genre": "House, Techno, Bass House, Tech House"
+    },
+    {
       "id": "showpass:1576791",
       "title": "Victoria Children’s Choir Presents: Signature Winter Concert",
       "venue": "Alix Goolden Performance Hall",
@@ -10471,7 +9991,7 @@
       "venue": "Royal Canadian Legion",
       "city": "Tofino",
       "date": "2026-12-06",
-      "start_time": "18:00",
+      "start_time": "18:30",
       "ticket_url": "https://www.showpass.com/forward-tofino-screening/",
       "price": "$15 CAD",
       "image_url": "https://doavub8d2uzrx.cloudfront.net/media/images/events/personal-8/images/a479abb6-3c8.png",
@@ -10514,6 +10034,18 @@
       "genre": null
     },
     {
+      "id": "coastculture:10127426",
+      "title": "Sechelt Legion: December Schedule",
+      "venue": "Sechelt Legion",
+      "city": "Sechelt",
+      "date": "2026-12-09",
+      "start_time": "15:00",
+      "ticket_url": "https://coastculture.com/event/sechelt-legion-december-schedule/2026-12-09/",
+      "price": null,
+      "image_url": "https://coastculture.com/wp-content/uploads/2026/11/Sechelt-Legion-Dec-Schedule-2026.jpg",
+      "genre": null
+    },
+    {
       "id": "coastculture:10126400",
       "title": "Heritage Playhouse: Sunshine Coast The Nutcracker",
       "venue": "Heritage Playhouse",
@@ -10523,6 +10055,18 @@
       "ticket_url": "https://coastculture.com/event/heritage-playhouse-sunshine-coast-the-nutcracker/2026-12-09/",
       "price": "$30",
       "image_url": "https://coastculture.com/wp-content/uploads/2026/11/Nutcracker-Dec-14.jpg",
+      "genre": null
+    },
+    {
+      "id": "gulfislandevents:10006147",
+      "title": "GISS Winter Music Show: The Blender",
+      "venue": "GISS",
+      "city": "Salt Spring Island",
+      "date": "2026-12-09",
+      "start_time": "19:00",
+      "ticket_url": "https://gulfislandevents.com/event/giss-winter-music-show-the-blender/2026-12-09/",
+      "price": "$10",
+      "image_url": "https://gulfislandevents.com/wp-content/uploads/2026/11/GISS-Winter-Music-Show-Final-Version-scaled.jpg",
       "genre": null
     },
     {
@@ -10538,6 +10082,18 @@
       "genre": null
     },
     {
+      "id": "coastculture:10127427",
+      "title": "Sechelt Legion: December Schedule",
+      "venue": "Sechelt Legion",
+      "city": "Sechelt",
+      "date": "2026-12-10",
+      "start_time": "15:00",
+      "ticket_url": "https://coastculture.com/event/sechelt-legion-december-schedule/2026-12-10/",
+      "price": null,
+      "image_url": "https://coastculture.com/wp-content/uploads/2026/11/Sechelt-Legion-Dec-Schedule-2026.jpg",
+      "genre": null
+    },
+    {
       "id": "coastculture:10126401",
       "title": "Heritage Playhouse: Sunshine Coast The Nutcracker",
       "venue": "Heritage Playhouse",
@@ -10550,9 +10106,21 @@
       "genre": null
     },
     {
+      "id": "gulfislandevents:10006148",
+      "title": "GISS Winter Music Show: The Blender",
+      "venue": "GISS",
+      "city": "Salt Spring Island",
+      "date": "2026-12-10",
+      "start_time": "19:00",
+      "ticket_url": "https://gulfislandevents.com/event/giss-winter-music-show-the-blender/2026-12-10/",
+      "price": "$10",
+      "image_url": "https://gulfislandevents.com/wp-content/uploads/2026/11/GISS-Winter-Music-Show-Final-Version-scaled.jpg",
+      "genre": null
+    },
+    {
       "id": "gulfislandevents:10006047",
       "title": "O siem… we are all family",
-      "venue": "Galiano South Hall",
+      "venue": "North Galiano Community Hall",
       "city": "Galiano Island",
       "date": "2026-12-10",
       "start_time": "19:30",
@@ -10622,6 +10190,18 @@
       "genre": null
     },
     {
+      "id": "coastculture:10127428",
+      "title": "Sechelt Legion: December Schedule",
+      "venue": "Sechelt Legion",
+      "city": "Sechelt",
+      "date": "2026-12-11",
+      "start_time": "15:00",
+      "ticket_url": "https://coastculture.com/event/sechelt-legion-december-schedule/2026-12-11/",
+      "price": null,
+      "image_url": "https://coastculture.com/wp-content/uploads/2026/11/Sechelt-Legion-Dec-Schedule-2026.jpg",
+      "genre": null
+    },
+    {
       "id": "coastculture:10121239",
       "title": "Madeira Park Legion: Eddy Edrik",
       "venue": "Madeira Park Legion",
@@ -10670,13 +10250,13 @@
       "genre": null
     },
     {
-      "id": "coastculture:10127001",
+      "id": "coastculture:286456",
       "title": "Suncoast Phoenix Community Choir Christmas Concert – ‘Joy”",
       "venue": "Chatelech Secondary School Theatre",
       "city": "Sechelt",
       "date": "2026-12-11",
       "start_time": "19:00",
-      "ticket_url": "https://coastculture.com/event/suncoast-phoenix-community-choir-christmas-concert-joy/2026-12-11/",
+      "ticket_url": "https://coastculture.com/event/suncoast-phoenix-community-choir-christmas-concert-joy/",
       "price": null,
       "image_url": "https://coastculture.com/wp-content/uploads/2026/11/IMG_0251.jpg",
       "genre": null
@@ -10786,7 +10366,7 @@
       "start_time": "21:00",
       "ticket_url": "https://www.showpass.com/junglecakesvictoria/",
       "price": "$25–$35 CAD",
-      "image_url": "https://doavub8d2uzrx.cloudfront.net/media/images/events/digital-motion/images/18WYK6-44028f98-3a4.png",
+      "image_url": "https://doavub8d2uzrx.cloudfront.net/media/images/events/digital-motion/images/2QOPYN-8880b17d-7b0.png",
       "genre": null
     },
     {
@@ -10838,15 +10418,27 @@
       "genre": null
     },
     {
-      "id": "coastculture:10127002",
+      "id": "coastculture:286734",
       "title": "Suncoast Phoenix Community Choir Christmas Concert – ‘Joy”",
-      "venue": "Chatelech Secondary School Theatre",
-      "city": "Sechelt",
+      "venue": "Calvary Baptist Church",
+      "city": "Gibsons",
       "date": "2026-12-12",
       "start_time": "14:00",
-      "ticket_url": "https://coastculture.com/event/suncoast-phoenix-community-choir-christmas-concert-joy/2026-12-12/",
+      "ticket_url": "https://coastculture.com/event/suncoast-phoenix-community-choir-christmas-concert-joy-2/",
       "price": null,
       "image_url": "https://coastculture.com/wp-content/uploads/2026/11/IMG_0251.jpg",
+      "genre": null
+    },
+    {
+      "id": "coastculture:286850",
+      "title": "PH Performance Centre: ‘I Will Light Candles This Christmas’",
+      "venue": "Pender Harbour Performance Centre",
+      "city": "Madeira Park",
+      "date": "2026-12-12",
+      "start_time": "14:00",
+      "ticket_url": "https://coastculture.com/event/ph-performance-centre-i-will-light-candles-this-christmas-2/",
+      "price": "$25",
+      "image_url": "https://coastculture.com/wp-content/uploads/2026/11/PHChoir-Christmas-Concert-Dec-12.jpg",
       "genre": null
     },
     {
@@ -10924,7 +10516,7 @@
     {
       "id": "gulfislandevents:10006058",
       "title": "O siem… we are all family",
-      "venue": "Galiano South Hall",
+      "venue": "North Galiano Community Hall",
       "city": "Galiano Island",
       "date": "2026-12-12",
       "start_time": "19:30",
@@ -11018,6 +10610,18 @@
       "genre": "Funk, Electronic"
     },
     {
+      "id": "vieme:6b0691b1b662df6597ef4880",
+      "title": "Ugly Christmas Sweater Party w/ The Big Ds, DJ Shawnessy & Nautika",
+      "venue": "LUX Nightclub, 240 Skinner St",
+      "city": "Nanaimo",
+      "date": "2026-12-12",
+      "start_time": null,
+      "ticket_url": "https://www.eventbrite.ca/e/the-ugly-sweater-party-lux-nightclub-tickets-2005437431342",
+      "price": null,
+      "image_url": "https://base44.app/api/apps/69557f7650f2cd95fbde4488/files/mp/public/69557f7650f2cd95fbde4488/73c280e9d10af7ce028a24cdba06e6d7_13806.png",
+      "genre": "House, Tech House, Bass House"
+    },
+    {
       "id": "vieme:6b0467a605912a378edf8f2d",
       "title": "The Good Juju Sound System Demonstration Event",
       "venue": "847 fort st",
@@ -11092,7 +10696,7 @@
     {
       "id": "gulfislandevents:10006059",
       "title": "O siem… we are all family",
-      "venue": "Galiano South Hall",
+      "venue": "North Galiano Community Hall",
       "city": "Galiano Island",
       "date": "2026-12-13",
       "start_time": "14:00",
@@ -11162,18 +10766,6 @@
       "genre": null
     },
     {
-      "id": "vieme:6aeb59700e46e4b1cac147c7",
-      "title": "Dubversified Culture x DYCE Present: UNDERGROWTH - El Niño",
-      "venue": "The Downbeat",
-      "city": "Victoria",
-      "date": "2026-12-13",
-      "start_time": null,
-      "ticket_url": "https://dubversified.tickit.ca/events/37962",
-      "price": null,
-      "image_url": "https://base44.app/api/apps/69557f7650f2cd95fbde4488/files/mp/public/69557f7650f2cd95fbde4488/02000d81b_886476142_1950939343543557_3621616473255426142_n.jpg",
-      "genre": "Bass, Breaks, Experimental Club"
-    },
-    {
       "id": "vieme:6afcc2798df68c96f375b560",
       "title": "Archer After Dark",
       "venue": "Archer Center, 847 Fort st.",
@@ -11184,6 +10776,18 @@
       "price": null,
       "image_url": "https://base44.app/api/apps/69557f7650f2cd95fbde4488/files/mp/public/69557f7650f2cd95fbde4488/d37abf223_Dec12Archerparty.PNG",
       "genre": "House"
+    },
+    {
+      "id": "vieme:6aeb59700e46e4b1cac147c7",
+      "title": "Dubversified Culture x DYCE Present: UNDERGROWTH - El Niño",
+      "venue": "The Downbeat",
+      "city": "Victoria",
+      "date": "2026-12-13",
+      "start_time": null,
+      "ticket_url": "https://dubversified.tickit.ca/events/37962",
+      "price": null,
+      "image_url": "https://base44.app/api/apps/69557f7650f2cd95fbde4488/files/mp/public/69557f7650f2cd95fbde4488/02000d81b_886476142_1950939343543557_3621616473255426142_n.jpg",
+      "genre": "Bass, Breaks, Experimental Club"
     },
     {
       "id": "humanitix:https-events-humanitix-com-jazzsocial-barrymiller-charslanding-portalberni-dec13",
@@ -11258,6 +10862,18 @@
       "genre": null
     },
     {
+      "id": "coastculture:10127429",
+      "title": "Sechelt Legion: December Schedule",
+      "venue": "Sechelt Legion",
+      "city": "Sechelt",
+      "date": "2026-12-16",
+      "start_time": "15:00",
+      "ticket_url": "https://coastculture.com/event/sechelt-legion-december-schedule/2026-12-16/",
+      "price": null,
+      "image_url": "https://coastculture.com/wp-content/uploads/2026/11/Sechelt-Legion-Dec-Schedule-2026.jpg",
+      "genre": null
+    },
+    {
       "id": "humanitix:electricmermaid-livereads-charslanding-portalberni-dec16",
       "title": "Electric Mermaid Live Reads: Members' Night 2026 @Char's 6pm | Port Alberni",
       "venue": "Char's Landing",
@@ -11267,6 +10883,18 @@
       "ticket_url": "https://events.humanitix.com/electricmermaid-livereads-charslanding-portalberni-dec16?hxchl=hex-pfl",
       "price": null,
       "image_url": "https://images.humanitix.com/i/d7ae5dcf-785e-4839-8c98-6c0767fb6533.jpg@original",
+      "genre": null
+    },
+    {
+      "id": "coastculture:10127430",
+      "title": "Sechelt Legion: December Schedule",
+      "venue": "Sechelt Legion",
+      "city": "Sechelt",
+      "date": "2026-12-17",
+      "start_time": "15:00",
+      "ticket_url": "https://coastculture.com/event/sechelt-legion-december-schedule/2026-12-17/",
+      "price": null,
+      "image_url": "https://coastculture.com/wp-content/uploads/2026/11/Sechelt-Legion-Dec-Schedule-2026.jpg",
       "genre": null
     },
     {
@@ -11342,6 +10970,18 @@
       "genre": null
     },
     {
+      "id": "coastculture:10127431",
+      "title": "Sechelt Legion: December Schedule",
+      "venue": "Sechelt Legion",
+      "city": "Sechelt",
+      "date": "2026-12-18",
+      "start_time": "15:00",
+      "ticket_url": "https://coastculture.com/event/sechelt-legion-december-schedule/2026-12-18/",
+      "price": null,
+      "image_url": "https://coastculture.com/wp-content/uploads/2026/11/Sechelt-Legion-Dec-Schedule-2026.jpg",
+      "genre": null
+    },
+    {
       "id": "coastculture:10121240",
       "title": "Madeira Park Legion: Eddy Edrik",
       "venue": "Madeira Park Legion",
@@ -11378,15 +11018,39 @@
       "genre": null
     },
     {
-      "id": "gulfislandevents:10005954",
-      "title": "Winter Solstice Music: 11th Annual Concert",
+      "id": "coastculture:286852",
+      "title": "PH Performance Centre: ‘I Will Light Candles This Christmas’",
+      "venue": "St Hilda&#8217;s Anglican Church",
+      "city": "Sechelt",
+      "date": "2026-12-18",
+      "start_time": "19:00",
+      "ticket_url": "https://coastculture.com/event/ph-performance-centre-i-will-light-candles-this-christmas/",
+      "price": null,
+      "image_url": "https://coastculture.com/wp-content/uploads/2026/11/PHChoir-Christmas-Concert-Dec-12.jpg",
+      "genre": null
+    },
+    {
+      "id": "coastculture:285822",
+      "title": "PR – Salsa Dance Night",
+      "venue": "Barking Bear Studio",
+      "city": "Powell River",
+      "date": "2026-12-18",
+      "start_time": "19:30",
+      "ticket_url": "https://coastculture.com/event/pr-salsa-dance-night/",
+      "price": "$20 – $30",
+      "image_url": "https://coastculture.com/wp-content/uploads/2026/11/Salsa-Nov-21.jpg",
+      "genre": null
+    },
+    {
+      "id": "gulfislandevents:10006138",
+      "title": "Winter Solstice Music Concert",
       "venue": "All Saints by-the-Sea Anglican Church",
       "city": "Salt Spring Island",
       "date": "2026-12-18",
-      "start_time": "15:00",
-      "ticket_url": "https://gulfislandevents.com/event/winter-solstice-music-11th-annual-concert/2026-12-18/1/",
+      "start_time": "03:00",
+      "ticket_url": "https://gulfislandevents.com/event/winter-solstice-music-concert/2026-12-18/1/",
       "price": "$35",
-      "image_url": "https://gulfislandevents.com/wp-content/uploads/2026/11/8.5x11-solstice-poster-1-scaled.jpg",
+      "image_url": "https://gulfislandevents.com/wp-content/uploads/2026/11/8.5x11-solstice-poster--scaled.jpg",
       "genre": null
     },
     {
@@ -11411,6 +11075,18 @@
       "ticket_url": "https://gulfislandevents.com/event/lauren-margison/",
       "price": "$35",
       "image_url": "https://gulfislandevents.com/wp-content/uploads/2026/10/921871054_5577191699173692_5995557191673487570_n-scaled.jpg",
+      "genre": null
+    },
+    {
+      "id": "gulfislandevents:47777",
+      "title": "Lauren Margison and Frances Armstrong",
+      "venue": "Galiano Community Hall",
+      "city": "Galiano Island",
+      "date": "2026-12-18",
+      "start_time": "19:30",
+      "ticket_url": "https://gulfislandevents.com/event/lauren-margison-and-frances-armstrong/",
+      "price": "$35.00",
+      "image_url": "https://gulfislandevents.com/wp-content/uploads/2026/11/IMG_3953-scaled.jpeg",
       "genre": null
     },
     {
@@ -11654,6 +11330,18 @@
       "genre": null
     },
     {
+      "id": "qathet365:10011514",
+      "title": "qathet dance collective",
+      "venue": "Elements Movement",
+      "city": "Powell River",
+      "date": "2026-12-20",
+      "start_time": "18:30",
+      "ticket_url": "https://qathet365.ca/event/qathet-dance-collective/2026-12-20/",
+      "price": null,
+      "image_url": null,
+      "genre": null
+    },
+    {
       "id": "cowichanpac:7815",
       "title": "A Cinematic Christmas",
       "venue": "Cowichan Performing Arts Centre",
@@ -11663,6 +11351,30 @@
       "ticket_url": "https://cowichanpac.ca/event/a-cinematic-christmas-2026-12-20/",
       "price": "$48",
       "image_url": "https://cowichanpac.ca/wp-content/uploads/2026/10/20-A-Cinematic-Christmas-vertical.png",
+      "genre": null
+    },
+    {
+      "id": "vieme:6b0da2ae7e1df585356a5215",
+      "title": "FEVER DREAM : KiNKY WiNTER SOLSTiCE",
+      "venue": "Private 250-capacity warehouse near downtown Victoria (address released to ticket holders day of event)",
+      "city": "Victoria",
+      "date": "2026-12-20",
+      "start_time": null,
+      "ticket_url": "https://www.eventbrite.ca/e/fever-dream-kinky-winter-solstice-tickets-2004386150934",
+      "price": null,
+      "image_url": "https://base44.app/api/apps/69557f7650f2cd95fbde4488/files/mp/public/69557f7650f2cd95fbde4488/0ba73f7074b0ed2368c62e8e122c99f1_https3A2F2Fcdn.webp",
+      "genre": "House, Techno, Indie Dance"
+    },
+    {
+      "id": "showpass:1584778",
+      "title": "End-of-Year Dinner and Dance",
+      "venue": "Saanich Commonwealth Place (Gary Oak Room)",
+      "city": "Victoria",
+      "date": "2026-12-20",
+      "start_time": "18:00",
+      "ticket_url": "https://www.showpass.com/end-of-year-dinner-and-dance/",
+      "price": "$10–$35 CAD",
+      "image_url": "https://doavub8d2uzrx.cloudfront.net/media/images/events/association-of-ghanaians-in-victoria-bc/images/2d9b1076-f6d.png",
       "genre": null
     },
     {
@@ -11798,6 +11510,18 @@
       "genre": null
     },
     {
+      "id": "coastculture:286906",
+      "title": "Ace’s Clubhouse: Comfies & Cocktails",
+      "venue": "Ace&#8217;s Clubhouse Bar &#038; Grill",
+      "city": "Pender Harbour",
+      "date": "2026-12-26",
+      "start_time": "13:00",
+      "ticket_url": "https://coastculture.com/event/aces-clubhouse-comfies-cocktails/",
+      "price": null,
+      "image_url": "https://coastculture.com/wp-content/uploads/2026/11/Cozy-Dec-26.jpg",
+      "genre": null
+    },
+    {
       "id": "qathet365:15054",
       "title": "Sing Along to Music from The Sound of Music",
       "venue": "Patricia Theatre",
@@ -11834,6 +11558,30 @@
       "genre": null
     },
     {
+      "id": "coastculture:286746",
+      "title": "Madeira Park Legion: New Year’s Eve Celebration Dinner & Dance",
+      "venue": "Madeira Park Legion",
+      "city": "Madeira Park",
+      "date": "2026-12-31",
+      "start_time": "19:00",
+      "ticket_url": "https://coastculture.com/event/madeira-park-legion-new-years-eve-celebration-dinner-dance/",
+      "price": null,
+      "image_url": "https://coastculture.com/wp-content/uploads/2026/11/madeira-park-NYE-Dec-31.jpg",
+      "genre": null
+    },
+    {
+      "id": "coastculture:286920",
+      "title": "Lighthouse Pub: New Year’s Eve – DJ Mama",
+      "venue": "Lighthouse Pub",
+      "city": "Sechelt",
+      "date": "2026-12-31",
+      "start_time": "20:00",
+      "ticket_url": "https://coastculture.com/event/lighthouse-pub-new-years-eve-dj-mama/",
+      "price": null,
+      "image_url": "https://coastculture.com/wp-content/uploads/2026/11/NYE-Lighthouse-Dec-31.jpg",
+      "genre": null
+    },
+    {
       "id": "coastculture:286111",
       "title": "RC Legion: New Years feat BiiSHoP",
       "venue": "Roberts Creek Legion",
@@ -11867,6 +11615,30 @@
       "ticket_url": "https://campbellrivernow.com/event/family-fun-nye/",
       "price": "Free",
       "image_url": "https://campbellrivernow.com/wp-content/uploads/2025/11/family-nye.webp",
+      "genre": null
+    },
+    {
+      "id": "showpass:1585093",
+      "title": "CCR TRIBUTE LIVE NEW YEARS EVE @ THE QUEENS NANAIMO!",
+      "venue": "The Queen’s Nanaimo",
+      "city": "Nanaimo",
+      "date": "2026-12-31",
+      "start_time": "19:00",
+      "ticket_url": "https://www.showpass.com/ccrnye/",
+      "price": "$40–$65 CAD",
+      "image_url": "https://doavub8d2uzrx.cloudfront.net/media/images/events/good-time-bookings/images/487ffa8a-207.png",
+      "genre": null
+    },
+    {
+      "id": "showpass:1585096",
+      "title": "TRAGICALLY HIP TRIBUTE LIVE NEW YEARS EVE @ THE QUEENS NANAIMO!",
+      "venue": "The Queen’s Nanaimo",
+      "city": "Nanaimo",
+      "date": "2026-12-31",
+      "start_time": "21:30",
+      "ticket_url": "https://www.showpass.com/thehipnye/",
+      "price": "$40–$65 CAD",
+      "image_url": "https://doavub8d2uzrx.cloudfront.net/media/images/events/good-time-bookings/images/a36557b1-31c.png",
       "genre": null
     },
     {
@@ -11918,6 +11690,18 @@
       "genre": null
     },
     {
+      "id": "vieme:6b0da2442e3ff4613b494ade",
+      "title": "Convergence NYE ft. OAKK & Donna Dada",
+      "venue": "Secret warehouse, Victoria (address sent to ticket holders)",
+      "city": "Victoria",
+      "date": "2027-01-01",
+      "start_time": null,
+      "ticket_url": "https://www.tickettailor.com/events/mindgarden/2533130",
+      "price": null,
+      "image_url": "https://base44.app/api/apps/69557f7650f2cd95fbde4488/files/mp/public/69557f7650f2cd95fbde4488/40830f4a46964d93454bb89ac39aba09_smpkac0ixczvjedhnn7e.jpg",
+      "genre": "Dubstep, UK Garage, Breakbeat, Bass House, Jungle, Downtempo"
+    },
+    {
       "id": "duke_saloon:outlaw-saturdays-2_2027-01-02",
       "title": "OUTLAW SATURDAYS",
       "venue": "The Duke Saloon",
@@ -11951,6 +11735,18 @@
       "ticket_url": "https://coastculture.com/event/rc-hall-pancakes-jams/2027-01-03/",
       "price": null,
       "image_url": "https://coastculture.com/wp-content/uploads/2026/08/pancakes-and-jams-mar-20.jpg",
+      "genre": null
+    },
+    {
+      "id": "qathet365:10011515",
+      "title": "qathet dance collective",
+      "venue": "Elements Movement",
+      "city": "Powell River",
+      "date": "2027-01-03",
+      "start_time": "18:30",
+      "ticket_url": "https://qathet365.ca/event/qathet-dance-collective/2027-01-03/",
+      "price": null,
+      "image_url": null,
       "genre": null
     },
     {
@@ -12194,6 +11990,18 @@
       "genre": null
     },
     {
+      "id": "qathet365:10011516",
+      "title": "qathet dance collective",
+      "venue": "Elements Movement",
+      "city": "Powell River",
+      "date": "2027-01-17",
+      "start_time": "18:30",
+      "ticket_url": "https://qathet365.ca/event/qathet-dance-collective/2027-01-17/",
+      "price": null,
+      "image_url": null,
+      "genre": null
+    },
+    {
       "id": "cowichanpac:7546",
       "title": "Cowichan Symphony Society: David Greenberg and Suzie LeBlanc with Victoria Baroque",
       "venue": "Killy Theatre at Brentwood College",
@@ -12239,6 +12047,18 @@
       "ticket_url": "https://www.rmts.bc.ca/production-detail-pages/2027-mcpherson-playhouse/shaun-majumder/",
       "price": null,
       "image_url": "https://doavub8d2uzrx.cloudfront.net/media/images/events/gatewayevents/images/a94f6ed8-5ad.png",
+      "genre": null
+    },
+    {
+      "id": "showpass:1573890",
+      "title": "Dine Around 2027 Gala Launch",
+      "venue": "Crystal Garden",
+      "city": "Victoria",
+      "date": "2027-01-21",
+      "start_time": "17:00",
+      "ticket_url": "https://www.showpass.com/dine-around-2027-gala-launch/",
+      "price": "$110–$125 CAD",
+      "image_url": "https://doavub8d2uzrx.cloudfront.net/media/images/events/dine-around-stay-in-town-victoria/images/2af2f39a-299.png",
       "genre": null
     },
     {
@@ -12323,6 +12143,18 @@
       "ticket_url": "https://upstairs.ca/event/saturdays-2/2027-01-23/",
       "price": null,
       "image_url": "https://upstairs.ca/wp-content/uploads/2023/12/UPSTAIRS-WORDPRESS-EVENT-COVER-PHOTOS-11.png",
+      "genre": null
+    },
+    {
+      "id": "coastculture:286931",
+      "title": "Raven’s Cry Theatre: Creedence Clearwater Relived – Bad Moon Riders CCR Tribute Concert",
+      "venue": "Raven&#8217;s Cry Theatre",
+      "city": "Sechelt",
+      "date": "2027-01-23",
+      "start_time": "19:30",
+      "ticket_url": "https://coastculture.com/event/ravens-cry-theatre-creedence-clearwater-relived-bad-moon-riders-ccr-tribute-concert/",
+      "price": "$49.95 – $51.95",
+      "image_url": "https://coastculture.com/wp-content/uploads/2026/11/Creedence-Jan-23.jpg",
       "genre": null
     },
     {
@@ -12515,6 +12347,18 @@
       "ticket_url": "https://performingartscomoxvalley.ca/event/journeys-quarantones-male-chorus-3/",
       "price": "$25 – $30",
       "image_url": "https://performingartscomoxvalley.ca/wp-content/uploads/2026/10/Journeys-final-2.png",
+      "genre": null
+    },
+    {
+      "id": "qathet365:10011517",
+      "title": "qathet dance collective",
+      "venue": "Elements Movement",
+      "city": "Powell River",
+      "date": "2027-01-31",
+      "start_time": "18:30",
+      "ticket_url": "https://qathet365.ca/event/qathet-dance-collective/2027-01-31/",
+      "price": null,
+      "image_url": null,
       "genre": null
     },
     {
@@ -12777,6 +12621,18 @@
       "date": "2027-02-14",
       "start_time": "13:00",
       "ticket_url": "https://qathet365.ca/event/lang-bay-song-circle/2027-02-14/",
+      "price": null,
+      "image_url": null,
+      "genre": null
+    },
+    {
+      "id": "qathet365:10011518",
+      "title": "qathet dance collective",
+      "venue": "Elements Movement",
+      "city": "Powell River",
+      "date": "2027-02-14",
+      "start_time": "18:30",
+      "ticket_url": "https://qathet365.ca/event/qathet-dance-collective/2027-02-14/",
       "price": null,
       "image_url": null,
       "genre": null
@@ -13046,6 +12902,18 @@
       "genre": null
     },
     {
+      "id": "qathet365:10011519",
+      "title": "qathet dance collective",
+      "venue": "Elements Movement",
+      "city": "Powell River",
+      "date": "2027-02-28",
+      "start_time": "18:30",
+      "ticket_url": "https://qathet365.ca/event/qathet-dance-collective/2027-02-28/",
+      "price": null,
+      "image_url": null,
+      "genre": null
+    },
+    {
       "id": "showpass:1581298",
       "title": "A Musical Offering - Courtenay (Pacific Baroque Festival)",
       "venue": "The Regier Theatre (The Old Church Theatre)",
@@ -13222,7 +13090,7 @@
       "start_time": null,
       "ticket_url": "https://www.sidwilliamstheatre.com/events/no-excuses-no-limits-by-ill-abilities/",
       "price": null,
-      "image_url": "https://www.sidwilliamstheatre.com/site/assets/files/850876/420a821b-aa9f-4f5d-a6fd-13e57544a2e6.800x800p50x50.jpg",
+      "image_url": "https://www.sidwilliamstheatre.com/site/assets/files/850876/027ea4cc-5206-446c-8d8e-5dad7551788d.800x800p50x50.jpg",
       "genre": null
     },
     {
@@ -13341,6 +13209,18 @@
       "date": "2027-03-14",
       "start_time": "13:00",
       "ticket_url": "https://qathet365.ca/event/lang-bay-song-circle/2027-03-14/",
+      "price": null,
+      "image_url": null,
+      "genre": null
+    },
+    {
+      "id": "qathet365:10011520",
+      "title": "qathet dance collective",
+      "venue": "Elements Movement",
+      "city": "Powell River",
+      "date": "2027-03-14",
+      "start_time": "18:30",
+      "ticket_url": "https://qathet365.ca/event/qathet-dance-collective/2027-03-14/",
       "price": null,
       "image_url": null,
       "genre": null
@@ -13562,6 +13442,18 @@
       "genre": null
     },
     {
+      "id": "qathet365:10011521",
+      "title": "qathet dance collective",
+      "venue": "Elements Movement",
+      "city": "Powell River",
+      "date": "2027-03-28",
+      "start_time": "18:30",
+      "ticket_url": "https://qathet365.ca/event/qathet-dance-collective/2027-03-28/",
+      "price": null,
+      "image_url": null,
+      "genre": null
+    },
+    {
       "id": "coastculture:10123260",
       "title": "Gibsons Legion: Singers Circle",
       "venue": "Gibsons Legion",
@@ -13778,6 +13670,18 @@
       "genre": null
     },
     {
+      "id": "qathet365:10011522",
+      "title": "qathet dance collective",
+      "venue": "Elements Movement",
+      "city": "Powell River",
+      "date": "2027-04-11",
+      "start_time": "18:30",
+      "ticket_url": "https://qathet365.ca/event/qathet-dance-collective/2027-04-11/",
+      "price": null,
+      "image_url": null,
+      "genre": null
+    },
+    {
       "id": "duke_saloon:backcountry-fridays_2027-04-16",
       "title": "BACKCOUNTRY FRIDAYS",
       "venue": "The Duke Saloon",
@@ -13946,6 +13850,18 @@
       "genre": null
     },
     {
+      "id": "qathet365:10011523",
+      "title": "qathet dance collective",
+      "venue": "Elements Movement",
+      "city": "Powell River",
+      "date": "2027-04-25",
+      "start_time": "18:30",
+      "ticket_url": "https://qathet365.ca/event/qathet-dance-collective/2027-04-25/",
+      "price": null,
+      "image_url": null,
+      "genre": null
+    },
+    {
       "id": "cowichanpac:7914",
       "title": "The Phil Collins Story",
       "venue": "Cowichan Performing Arts Centre",
@@ -14066,6 +13982,18 @@
       "genre": null
     },
     {
+      "id": "qathet365:10011524",
+      "title": "qathet dance collective",
+      "venue": "Elements Movement",
+      "city": "Powell River",
+      "date": "2027-05-09",
+      "start_time": "18:30",
+      "ticket_url": "https://qathet365.ca/event/qathet-dance-collective/2027-05-09/",
+      "price": null,
+      "image_url": null,
+      "genre": null
+    },
+    {
       "id": "cowichanpac:7960",
       "title": "Ian Thomas…Not Gone Yet!",
       "venue": "Cowichan Performing Arts Centre",
@@ -14123,6 +14051,18 @@
       "ticket_url": "https://cowichanpac.ca/event/the-legend-of-garth-brooks-tribute-2027-05-20/",
       "price": "$59",
       "image_url": "https://cowichanpac.ca/wp-content/uploads/2026/11/Garth-Tribute-Duncan-8.5-x-11-scaled.jpg",
+      "genre": null
+    },
+    {
+      "id": "qathet365:10011525",
+      "title": "qathet dance collective",
+      "venue": "Elements Movement",
+      "city": "Powell River",
+      "date": "2027-05-23",
+      "start_time": "18:30",
+      "ticket_url": "https://qathet365.ca/event/qathet-dance-collective/2027-05-23/",
+      "price": null,
+      "image_url": null,
       "genre": null
     },
     {
@@ -14186,6 +14126,18 @@
       "genre": null
     },
     {
+      "id": "qathet365:10011526",
+      "title": "qathet dance collective",
+      "venue": "Elements Movement",
+      "city": "Powell River",
+      "date": "2027-06-06",
+      "start_time": "18:30",
+      "ticket_url": "https://qathet365.ca/event/qathet-dance-collective/2027-06-06/",
+      "price": null,
+      "image_url": null,
+      "genre": null
+    },
+    {
       "id": "qathet365:10009053",
       "title": "Lang Bay Song Circle",
       "venue": null,
@@ -14193,6 +14145,18 @@
       "date": "2027-06-13",
       "start_time": "13:00",
       "ticket_url": "https://qathet365.ca/event/lang-bay-song-circle/2027-06-13/",
+      "price": null,
+      "image_url": null,
+      "genre": null
+    },
+    {
+      "id": "qathet365:10011527",
+      "title": "qathet dance collective",
+      "venue": "Elements Movement",
+      "city": "Powell River",
+      "date": "2027-06-20",
+      "start_time": "18:30",
+      "ticket_url": "https://qathet365.ca/event/qathet-dance-collective/2027-06-20/",
       "price": null,
       "image_url": null,
       "genre": null
@@ -14210,6 +14174,18 @@
       "genre": null
     },
     {
+      "id": "qathet365:10011528",
+      "title": "qathet dance collective",
+      "venue": "Elements Movement",
+      "city": "Powell River",
+      "date": "2027-07-04",
+      "start_time": "18:30",
+      "ticket_url": "https://qathet365.ca/event/qathet-dance-collective/2027-07-04/",
+      "price": null,
+      "image_url": null,
+      "genre": null
+    },
+    {
       "id": "qathet365:10009054",
       "title": "Lang Bay Song Circle",
       "venue": null,
@@ -14217,6 +14193,42 @@
       "date": "2027-07-11",
       "start_time": "13:00",
       "ticket_url": "https://qathet365.ca/event/lang-bay-song-circle/2027-07-11/",
+      "price": null,
+      "image_url": null,
+      "genre": null
+    },
+    {
+      "id": "showpass:1563267",
+      "title": "2027 WCL All-Star HOME-RUN DERBY and ALL-STAR GAME PACKAGE",
+      "venue": "Wilson's Group Stadium at Royal Athletic Park",
+      "city": "Victoria",
+      "date": "2027-07-13",
+      "start_time": "18:30",
+      "ticket_url": "https://www.showpass.com/2027-wcl-all-star-home-run-derby-and-all-star-game-package/",
+      "price": "$50–$105 CAD",
+      "image_url": "https://doavub8d2uzrx.cloudfront.net/media/images/events/victoria-harbourcats/images/472702bd-6c3.png",
+      "genre": null
+    },
+    {
+      "id": "qathet365:10011529",
+      "title": "qathet dance collective",
+      "venue": "Elements Movement",
+      "city": "Powell River",
+      "date": "2027-07-18",
+      "start_time": "18:30",
+      "ticket_url": "https://qathet365.ca/event/qathet-dance-collective/2027-07-18/",
+      "price": null,
+      "image_url": null,
+      "genre": null
+    },
+    {
+      "id": "qathet365:10011530",
+      "title": "qathet dance collective",
+      "venue": "Elements Movement",
+      "city": "Powell River",
+      "date": "2027-08-01",
+      "start_time": "18:30",
+      "ticket_url": "https://qathet365.ca/event/qathet-dance-collective/2027-08-01/",
       "price": null,
       "image_url": null,
       "genre": null
@@ -14246,6 +14258,30 @@
       "genre": null
     },
     {
+      "id": "qathet365:10011531",
+      "title": "qathet dance collective",
+      "venue": "Elements Movement",
+      "city": "Powell River",
+      "date": "2027-08-15",
+      "start_time": "18:30",
+      "ticket_url": "https://qathet365.ca/event/qathet-dance-collective/2027-08-15/",
+      "price": null,
+      "image_url": null,
+      "genre": null
+    },
+    {
+      "id": "qathet365:10011532",
+      "title": "qathet dance collective",
+      "venue": "Elements Movement",
+      "city": "Powell River",
+      "date": "2027-08-29",
+      "start_time": "18:30",
+      "ticket_url": "https://qathet365.ca/event/qathet-dance-collective/2027-08-29/",
+      "price": null,
+      "image_url": null,
+      "genre": null
+    },
+    {
       "id": "qathet365:10009056",
       "title": "Lang Bay Song Circle",
       "venue": null,
@@ -14253,6 +14289,30 @@
       "date": "2027-09-12",
       "start_time": "13:00",
       "ticket_url": "https://qathet365.ca/event/lang-bay-song-circle/2027-09-12/",
+      "price": null,
+      "image_url": null,
+      "genre": null
+    },
+    {
+      "id": "qathet365:10011533",
+      "title": "qathet dance collective",
+      "venue": "Elements Movement",
+      "city": "Powell River",
+      "date": "2027-09-12",
+      "start_time": "18:30",
+      "ticket_url": "https://qathet365.ca/event/qathet-dance-collective/2027-09-12/",
+      "price": null,
+      "image_url": null,
+      "genre": null
+    },
+    {
+      "id": "qathet365:10011534",
+      "title": "qathet dance collective",
+      "venue": "Elements Movement",
+      "city": "Powell River",
+      "date": "2027-09-26",
+      "start_time": "18:30",
+      "ticket_url": "https://qathet365.ca/event/qathet-dance-collective/2027-09-26/",
       "price": null,
       "image_url": null,
       "genre": null
@@ -14270,6 +14330,42 @@
       "genre": null
     },
     {
+      "id": "qathet365:10011535",
+      "title": "qathet dance collective",
+      "venue": "Elements Movement",
+      "city": "Powell River",
+      "date": "2027-10-10",
+      "start_time": "18:30",
+      "ticket_url": "https://qathet365.ca/event/qathet-dance-collective/2027-10-10/",
+      "price": null,
+      "image_url": null,
+      "genre": null
+    },
+    {
+      "id": "qathet365:10011536",
+      "title": "qathet dance collective",
+      "venue": "Elements Movement",
+      "city": "Powell River",
+      "date": "2027-10-24",
+      "start_time": "18:30",
+      "ticket_url": "https://qathet365.ca/event/qathet-dance-collective/2027-10-24/",
+      "price": null,
+      "image_url": null,
+      "genre": null
+    },
+    {
+      "id": "qathet365:10011537",
+      "title": "qathet dance collective",
+      "venue": "Elements Movement",
+      "city": "Powell River",
+      "date": "2027-11-07",
+      "start_time": "18:30",
+      "ticket_url": "https://qathet365.ca/event/qathet-dance-collective/2027-11-07/",
+      "price": null,
+      "image_url": null,
+      "genre": null
+    },
+    {
       "id": "qathet365:10009058",
       "title": "Lang Bay Song Circle",
       "venue": null,
@@ -14277,6 +14373,18 @@
       "date": "2027-11-14",
       "start_time": "13:00",
       "ticket_url": "https://qathet365.ca/event/lang-bay-song-circle/2027-11-14/",
+      "price": null,
+      "image_url": null,
+      "genre": null
+    },
+    {
+      "id": "qathet365:10011538",
+      "title": "qathet dance collective",
+      "venue": "Elements Movement",
+      "city": "Powell River",
+      "date": "2027-11-21",
+      "start_time": "18:30",
+      "ticket_url": "https://qathet365.ca/event/qathet-dance-collective/2027-11-21/",
       "price": null,
       "image_url": null,
       "genre": null
@@ -14306,6 +14414,18 @@
       "genre": null
     },
     {
+      "id": "qathet365:10011539",
+      "title": "qathet dance collective",
+      "venue": "Elements Movement",
+      "city": "Powell River",
+      "date": "2027-12-05",
+      "start_time": "18:30",
+      "ticket_url": "https://qathet365.ca/event/qathet-dance-collective/2027-12-05/",
+      "price": null,
+      "image_url": null,
+      "genre": null
+    },
+    {
       "id": "qathet365:10009059",
       "title": "Lang Bay Song Circle",
       "venue": null,
@@ -14313,6 +14433,30 @@
       "date": "2027-12-12",
       "start_time": "13:00",
       "ticket_url": "https://qathet365.ca/event/lang-bay-song-circle/2027-12-12/",
+      "price": null,
+      "image_url": null,
+      "genre": null
+    },
+    {
+      "id": "qathet365:10011540",
+      "title": "qathet dance collective",
+      "venue": "Elements Movement",
+      "city": "Powell River",
+      "date": "2027-12-19",
+      "start_time": "18:30",
+      "ticket_url": "https://qathet365.ca/event/qathet-dance-collective/2027-12-19/",
+      "price": null,
+      "image_url": null,
+      "genre": null
+    },
+    {
+      "id": "qathet365:10011541",
+      "title": "qathet dance collective",
+      "venue": "Elements Movement",
+      "city": "Powell River",
+      "date": "2028-01-02",
+      "start_time": "18:30",
+      "ticket_url": "https://qathet365.ca/event/qathet-dance-collective/2028-01-02/",
       "price": null,
       "image_url": null,
       "genre": null
@@ -14330,6 +14474,30 @@
       "genre": null
     },
     {
+      "id": "qathet365:10011542",
+      "title": "qathet dance collective",
+      "venue": "Elements Movement",
+      "city": "Powell River",
+      "date": "2028-01-16",
+      "start_time": "18:30",
+      "ticket_url": "https://qathet365.ca/event/qathet-dance-collective/2028-01-16/",
+      "price": null,
+      "image_url": null,
+      "genre": null
+    },
+    {
+      "id": "qathet365:10011543",
+      "title": "qathet dance collective",
+      "venue": "Elements Movement",
+      "city": "Powell River",
+      "date": "2028-01-30",
+      "start_time": "18:30",
+      "ticket_url": "https://qathet365.ca/event/qathet-dance-collective/2028-01-30/",
+      "price": null,
+      "image_url": null,
+      "genre": null
+    },
+    {
       "id": "qathet365:10009061",
       "title": "Lang Bay Song Circle",
       "venue": null,
@@ -14337,6 +14505,30 @@
       "date": "2028-02-13",
       "start_time": "13:00",
       "ticket_url": "https://qathet365.ca/event/lang-bay-song-circle/2028-02-13/",
+      "price": null,
+      "image_url": null,
+      "genre": null
+    },
+    {
+      "id": "qathet365:10011544",
+      "title": "qathet dance collective",
+      "venue": "Elements Movement",
+      "city": "Powell River",
+      "date": "2028-02-13",
+      "start_time": "18:30",
+      "ticket_url": "https://qathet365.ca/event/qathet-dance-collective/2028-02-13/",
+      "price": null,
+      "image_url": null,
+      "genre": null
+    },
+    {
+      "id": "qathet365:10011545",
+      "title": "qathet dance collective",
+      "venue": "Elements Movement",
+      "city": "Powell River",
+      "date": "2028-02-27",
+      "start_time": "18:30",
+      "ticket_url": "https://qathet365.ca/event/qathet-dance-collective/2028-02-27/",
       "price": null,
       "image_url": null,
       "genre": null
@@ -14354,6 +14546,30 @@
       "genre": null
     },
     {
+      "id": "qathet365:10011546",
+      "title": "qathet dance collective",
+      "venue": "Elements Movement",
+      "city": "Powell River",
+      "date": "2028-03-12",
+      "start_time": "18:30",
+      "ticket_url": "https://qathet365.ca/event/qathet-dance-collective/2028-03-12/",
+      "price": null,
+      "image_url": null,
+      "genre": null
+    },
+    {
+      "id": "qathet365:10011547",
+      "title": "qathet dance collective",
+      "venue": "Elements Movement",
+      "city": "Powell River",
+      "date": "2028-03-26",
+      "start_time": "18:30",
+      "ticket_url": "https://qathet365.ca/event/qathet-dance-collective/2028-03-26/",
+      "price": null,
+      "image_url": null,
+      "genre": null
+    },
+    {
       "id": "qathet365:10009063",
       "title": "Lang Bay Song Circle",
       "venue": null,
@@ -14361,6 +14577,42 @@
       "date": "2028-04-09",
       "start_time": "13:00",
       "ticket_url": "https://qathet365.ca/event/lang-bay-song-circle/2028-04-09/",
+      "price": null,
+      "image_url": null,
+      "genre": null
+    },
+    {
+      "id": "qathet365:10011548",
+      "title": "qathet dance collective",
+      "venue": "Elements Movement",
+      "city": "Powell River",
+      "date": "2028-04-09",
+      "start_time": "18:30",
+      "ticket_url": "https://qathet365.ca/event/qathet-dance-collective/2028-04-09/",
+      "price": null,
+      "image_url": null,
+      "genre": null
+    },
+    {
+      "id": "qathet365:10011549",
+      "title": "qathet dance collective",
+      "venue": "Elements Movement",
+      "city": "Powell River",
+      "date": "2028-04-23",
+      "start_time": "18:30",
+      "ticket_url": "https://qathet365.ca/event/qathet-dance-collective/2028-04-23/",
+      "price": null,
+      "image_url": null,
+      "genre": null
+    },
+    {
+      "id": "qathet365:10011550",
+      "title": "qathet dance collective",
+      "venue": "Elements Movement",
+      "city": "Powell River",
+      "date": "2028-05-07",
+      "start_time": "18:30",
+      "ticket_url": "https://qathet365.ca/event/qathet-dance-collective/2028-05-07/",
       "price": null,
       "image_url": null,
       "genre": null
@@ -14378,6 +14630,30 @@
       "genre": null
     },
     {
+      "id": "qathet365:10011551",
+      "title": "qathet dance collective",
+      "venue": "Elements Movement",
+      "city": "Powell River",
+      "date": "2028-05-21",
+      "start_time": "18:30",
+      "ticket_url": "https://qathet365.ca/event/qathet-dance-collective/2028-05-21/",
+      "price": null,
+      "image_url": null,
+      "genre": null
+    },
+    {
+      "id": "qathet365:10011552",
+      "title": "qathet dance collective",
+      "venue": "Elements Movement",
+      "city": "Powell River",
+      "date": "2028-06-04",
+      "start_time": "18:30",
+      "ticket_url": "https://qathet365.ca/event/qathet-dance-collective/2028-06-04/",
+      "price": null,
+      "image_url": null,
+      "genre": null
+    },
+    {
       "id": "qathet365:10009065",
       "title": "Lang Bay Song Circle",
       "venue": null,
@@ -14385,6 +14661,30 @@
       "date": "2028-06-11",
       "start_time": "13:00",
       "ticket_url": "https://qathet365.ca/event/lang-bay-song-circle/2028-06-11/",
+      "price": null,
+      "image_url": null,
+      "genre": null
+    },
+    {
+      "id": "qathet365:10011553",
+      "title": "qathet dance collective",
+      "venue": "Elements Movement",
+      "city": "Powell River",
+      "date": "2028-06-18",
+      "start_time": "18:30",
+      "ticket_url": "https://qathet365.ca/event/qathet-dance-collective/2028-06-18/",
+      "price": null,
+      "image_url": null,
+      "genre": null
+    },
+    {
+      "id": "qathet365:10011554",
+      "title": "qathet dance collective",
+      "venue": "Elements Movement",
+      "city": "Powell River",
+      "date": "2028-07-02",
+      "start_time": "18:30",
+      "ticket_url": "https://qathet365.ca/event/qathet-dance-collective/2028-07-02/",
       "price": null,
       "image_url": null,
       "genre": null
@@ -14402,6 +14702,30 @@
       "genre": null
     },
     {
+      "id": "qathet365:10011555",
+      "title": "qathet dance collective",
+      "venue": "Elements Movement",
+      "city": "Powell River",
+      "date": "2028-07-16",
+      "start_time": "18:30",
+      "ticket_url": "https://qathet365.ca/event/qathet-dance-collective/2028-07-16/",
+      "price": null,
+      "image_url": null,
+      "genre": null
+    },
+    {
+      "id": "qathet365:10011556",
+      "title": "qathet dance collective",
+      "venue": "Elements Movement",
+      "city": "Powell River",
+      "date": "2028-07-30",
+      "start_time": "18:30",
+      "ticket_url": "https://qathet365.ca/event/qathet-dance-collective/2028-07-30/",
+      "price": null,
+      "image_url": null,
+      "genre": null
+    },
+    {
       "id": "qathet365:10009067",
       "title": "Lang Bay Song Circle",
       "venue": null,
@@ -14409,6 +14733,30 @@
       "date": "2028-08-13",
       "start_time": "13:00",
       "ticket_url": "https://qathet365.ca/event/lang-bay-song-circle/2028-08-13/",
+      "price": null,
+      "image_url": null,
+      "genre": null
+    },
+    {
+      "id": "qathet365:10011557",
+      "title": "qathet dance collective",
+      "venue": "Elements Movement",
+      "city": "Powell River",
+      "date": "2028-08-13",
+      "start_time": "18:30",
+      "ticket_url": "https://qathet365.ca/event/qathet-dance-collective/2028-08-13/",
+      "price": null,
+      "image_url": null,
+      "genre": null
+    },
+    {
+      "id": "qathet365:10011558",
+      "title": "qathet dance collective",
+      "venue": "Elements Movement",
+      "city": "Powell River",
+      "date": "2028-08-27",
+      "start_time": "18:30",
+      "ticket_url": "https://qathet365.ca/event/qathet-dance-collective/2028-08-27/",
       "price": null,
       "image_url": null,
       "genre": null
@@ -14426,6 +14774,30 @@
       "genre": null
     },
     {
+      "id": "qathet365:10011559",
+      "title": "qathet dance collective",
+      "venue": "Elements Movement",
+      "city": "Powell River",
+      "date": "2028-09-10",
+      "start_time": "18:30",
+      "ticket_url": "https://qathet365.ca/event/qathet-dance-collective/2028-09-10/",
+      "price": null,
+      "image_url": null,
+      "genre": null
+    },
+    {
+      "id": "qathet365:10011560",
+      "title": "qathet dance collective",
+      "venue": "Elements Movement",
+      "city": "Powell River",
+      "date": "2028-09-24",
+      "start_time": "18:30",
+      "ticket_url": "https://qathet365.ca/event/qathet-dance-collective/2028-09-24/",
+      "price": null,
+      "image_url": null,
+      "genre": null
+    },
+    {
       "id": "qathet365:10009069",
       "title": "Lang Bay Song Circle",
       "venue": null,
@@ -14438,6 +14810,42 @@
       "genre": null
     },
     {
+      "id": "qathet365:10011561",
+      "title": "qathet dance collective",
+      "venue": "Elements Movement",
+      "city": "Powell River",
+      "date": "2028-10-08",
+      "start_time": "18:30",
+      "ticket_url": "https://qathet365.ca/event/qathet-dance-collective/2028-10-08/",
+      "price": null,
+      "image_url": null,
+      "genre": null
+    },
+    {
+      "id": "qathet365:10011562",
+      "title": "qathet dance collective",
+      "venue": "Elements Movement",
+      "city": "Powell River",
+      "date": "2028-10-22",
+      "start_time": "18:30",
+      "ticket_url": "https://qathet365.ca/event/qathet-dance-collective/2028-10-22/",
+      "price": null,
+      "image_url": null,
+      "genre": null
+    },
+    {
+      "id": "qathet365:10011563",
+      "title": "qathet dance collective",
+      "venue": "Elements Movement",
+      "city": "Powell River",
+      "date": "2028-11-05",
+      "start_time": "18:30",
+      "ticket_url": "https://qathet365.ca/event/qathet-dance-collective/2028-11-05/",
+      "price": null,
+      "image_url": null,
+      "genre": null
+    },
+    {
       "id": "qathet365:10009070",
       "title": "Lang Bay Song Circle",
       "venue": null,
@@ -14445,6 +14853,18 @@
       "date": "2028-11-12",
       "start_time": "13:00",
       "ticket_url": "https://qathet365.ca/event/lang-bay-song-circle/2028-11-12/",
+      "price": null,
+      "image_url": null,
+      "genre": null
+    },
+    {
+      "id": "qathet365:10011564",
+      "title": "qathet dance collective",
+      "venue": "Elements Movement",
+      "city": "Powell River",
+      "date": "2028-11-19",
+      "start_time": "18:30",
+      "ticket_url": "https://qathet365.ca/event/qathet-dance-collective/2028-11-19/",
       "price": null,
       "image_url": null,
       "genre": null
